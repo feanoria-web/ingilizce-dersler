@@ -382,6 +382,28 @@
     "url": "lessons/a2/day-08.html"
   },
   {
+    "id": "a2/day-09",
+    "level": "A2",
+    "title": "Hobiler, kültür ve alışveriş",
+    "description": "A2 dokuzuncu ders (30 Kasım – 1 Aralık, iki gün, 4 × 100 dk): hobi fiilleri (play, do, make, take, go), can / can't ve good at ile yetenekler, bir hobi metni yazmak, sinema ve tiyatroya ne sıklıkla gidildiği, müzik türleri ve Âşık Veysel, Agatha Christie ve Orhan Pamuk, kitap kapaklarından tür tahmini, film türleri, bir film eleştirisini okumak ve yazmak, roman, hikâye ve tiyatroda karakterler, yazın türleri ve kitap sohbetini sürdürmek, temel yiyecekler, meyve ve sebzeler, sayılabilen ve sayılamayan isimler, a few / a little / much / many / a lot of / too much.",
+    "number": 9,
+    "order": 9,
+    "date": "2026-11-30",
+    "duration": "400 dk",
+    "tags": [
+      "Hobiler",
+      "can / can't",
+      "Sinema ve tiyatro",
+      "Müzik",
+      "Kitaplar",
+      "Filmler",
+      "Karakterler",
+      "Alışveriş",
+      "Miktarlar"
+    ],
+    "url": "lessons/a2/day-09.html"
+  },
+  {
     "id": "a2/practice",
     "level": "A2",
     "title": "Tanışma ve konuşma · Ek çalışma",
@@ -625,6 +647,28 @@
       "İş deneyimi"
     ],
     "url": "lessons/b1/day-11.html"
+  },
+  {
+    "id": "b1/day-12",
+    "level": "B1",
+    "title": "İş dünyası: ilandan toplantıya",
+    "description": "B1 on ikinci ders, 30 Kasım – 2 Aralık (üç gün, 6 × 100 dk): meslek istatistiklerini gösteren grafik ve tablolar, revaçtaki meslekler hakkında yazı ve röportaj, meslek seçiminde amaç, arzu ve ihtiyaçlar, iş ilanları ve kişi–ilan eşleştirme, dolaylı sorularla bilgi istemek, başvuru e-postası / ön yazı, tablo şeklinde CV, görüşme randevusu almak ve değiştirmek, iş görüşmesinde deneyim, iletişim, teknoloji ve başvuru nedeni, çalışma koşulları, tekrar ettirmek ve açıklama istemek, iş yerinde roller, iş arkadaşlarıyla iletişim, not ve mesajlar ile dolaylı anlatım, öğrenme günlüğü, grupta karar almak, resmî toplantılar ve kısa notlar.",
+    "number": 12,
+    "order": 12,
+    "date": "2026-11-30",
+    "duration": "600 dk",
+    "tags": [
+      "Grafikler",
+      "Meslekler",
+      "İş ilanları",
+      "Dolaylı sorular",
+      "Başvuru",
+      "CV",
+      "İş görüşmesi",
+      "Reported speech",
+      "Toplantılar"
+    ],
+    "url": "lessons/b1/day-12.html"
   },
   {
     "id": "b1/practice",
