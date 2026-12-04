@@ -215,6 +215,29 @@ window.LESSON_CATALOG = [
     "url": "lessons/a1/day-10.html"
   },
   {
+    "id": "a1/day-11",
+    "level": "A1",
+    "title": "Aylar, özel günler, hava ve hobiler",
+    "description": "A1 on birinci ders (5–6 Aralık, iki gün, her gün 09.00–13.00, sekiz bölüm): yılın ayları, önceki ve sonraki ay, mevsimler, sıra sayıları ve tarihler, doğum günleri, önemli günler, Ramazan Bayramı ve Kurban Bayramı, özel bir günü anlatan metinler, first / then / after that / finally, özel bir günü yazmak, hava durumu, love / like / don't mind / hate + -ing, hobi resimleri, Do you like …? soruları ve sınıf anketi, hobi ve alışkanlık metinleri, doğru / yanlış, bir dakikalık konuşma.",
+    "number": 11,
+    "order": 11,
+    "date": "2026-12-05",
+    "duration": "420 dk",
+    "tags": [
+      "Aylar",
+      "Mevsimler",
+      "Tarihler",
+      "Doğum günü",
+      "Önemli günler",
+      "Bayramlar",
+      "Sıra kelimeleri",
+      "Hava durumu",
+      "Sevdiklerim",
+      "Hobiler"
+    ],
+    "url": "lessons/a1/day-11.html"
+  },
+  {
     "id": "a2/day-01",
     "level": "A2",
     "title": "Tanışma ve iletişim",
