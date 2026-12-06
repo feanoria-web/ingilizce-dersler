@@ -428,6 +428,31 @@ window.LESSON_CATALOG = [
     "url": "lessons/a2/day-09.html"
   },
   {
+    "id": "a2/day-10",
+    "level": "A2",
+    "title": "Mutfak, tarifler ve alışveriş",
+    "description": "A2 onuncu ders (7–8 Aralık, iki gün, 4 × 100 dk): enough, too much / too many, too little / too few ve not … any ile yeterli, fazla ve hiç, How much / How many soruları ve ambalaj kelimeleri, yemek hazırlama fiilleri (haşlamak, kızartmak, sıkmak …), emir kipiyle tarif dili, Kolay gelsin ve Afiyet olsun gibi kalıp sözlerin karşılıkları, yapabildiğimiz yemekler, öğün tercihleri, vejetaryen ve vegan beslenme, resimli tarif sıralama, sıralama sözcükleriyle tarif yazmak, mutfak kültürü okuma metni, mağazada renk, beden ve çeşitle tarif edip fiyat sormak, öneri ve tavsiye, ihtiyaç ve yardım, kıyafet değişimi canlandırması.",
+    "number": 10,
+    "order": 10,
+    "date": "2026-12-07",
+    "duration": "400 dk",
+    "tags": [
+      "enough / too much",
+      "How much / How many",
+      "Mutfak fiilleri",
+      "Tarif dili",
+      "Kalıp sözler",
+      "Öğünler",
+      "Vejetaryen ve vegan",
+      "Tarif yazmak",
+      "Mutfak kültürü",
+      "Mağazada",
+      "Tavsiye",
+      "Yardım"
+    ],
+    "url": "lessons/a2/day-10.html"
+  },
+  {
     "id": "a2/practice",
     "level": "A2",
     "title": "Tanışma ve konuşma · Ek çalışma",
@@ -693,6 +718,33 @@ window.LESSON_CATALOG = [
       "Toplantılar"
     ],
     "url": "lessons/b1/day-12.html"
+  },
+  {
+    "id": "b1/day-13",
+    "level": "B1",
+    "title": "Toplum ve şehir hayatı: aileden yeni eve",
+    "description": "B1 on üçüncü ders, 7–9 Aralık (üç gün, 6 × 100 dk): apartman yönetim toplantısında not almak ve notu özete çevirmek, bir işin nasıl yapılacağını anlatmak (make sure, remember to, once, otherwise), iş hayatında bir başarı öyküsü (past perfect, managed to), aile yapıları ve akrabalık kelimeleri, arkadaşlık ve komşuluk, misafirlik, bir tartışmaya katılmak, ilişkilerde ve davranışlarda değişim (used to, would, no longer), sorunu ve nedenlerini açıklamak, kibarca katılmak ve itiraz etmek, görgü ve nezaket üzerine radyo ve TV konuşmaları, Atatürkçü düşüncenin temel fikirleri, farklı derecelerde zorunluluk (must, have to, should, mustn't, don't have to), toplumsal kurallar röportajı, ev ilanları ve taşınma nedenleri.",
+    "number": 13,
+    "order": 13,
+    "date": "2026-12-07",
+    "duration": "600 dk",
+    "tags": [
+      "Toplantı notları",
+      "Talimat",
+      "Başarı öyküsü",
+      "Aile yapıları",
+      "Komşuluk",
+      "Misafirlik",
+      "Değişim",
+      "Sorunlar",
+      "Katılmak ve itiraz",
+      "Görgü ve nezaket",
+      "Atatürkçülük",
+      "Zorunluluk",
+      "Ev ilanları",
+      "Taşınma"
+    ],
+    "url": "lessons/b1/day-13.html"
   },
   {
     "id": "b1/practice",
