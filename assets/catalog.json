@@ -237,6 +237,34 @@
     "url": "lessons/a1/day-11.html"
   },
   {
+    "id": "a1/day-12",
+    "level": "A1",
+    "title": "Metinler, en sevdiklerim, ünlüler ve alışveriş",
+    "description": "A1 on ikinci ders (12–13 Aralık, iki gün, her gün 09.00–13.00, sekiz bölüm): hobi metninde doğru ve yanlış bilgi, metin hakkında soru sormak (Who, Where, When, How often, does), en sevdiğim film, oyuncu ve hayvan, paragraf yazmak, olumlu ve olumsuz cümleler, can / can't, ünlüler nerede yaşıyor ve ne yapıyor, hayranı olduğum kişi, fiyatları söylemek, How much is this / are those?, artı, eksi, çarpı, bölü, anonslardaki rakam, fiyat ve saatler, mağazada satıcı ve müşteri, Anlamadım!, sözlük kullanmak, tabelalar, afişler ve kataloglar, birbirine bağlı cümleler.",
+    "number": 12,
+    "order": 12,
+    "date": "2026-12-12",
+    "duration": "420 dk",
+    "tags": [
+      "Doğru / yanlış",
+      "Soru sormak",
+      "En sevdiklerim",
+      "Paragraf",
+      "Olumsuz cümle",
+      "can / can't",
+      "Ünlüler",
+      "Fiyatlar",
+      "Hesap",
+      "Anonslar",
+      "Mağaza",
+      "Anlamadım",
+      "Sözlük",
+      "Tabelalar",
+      "Katalog"
+    ],
+    "url": "lessons/a1/day-12.html"
+  },
+  {
     "id": "a2/day-01",
     "level": "A2",
     "title": "Tanışma ve iletişim",
