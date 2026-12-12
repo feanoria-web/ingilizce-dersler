@@ -956,6 +956,18 @@ table.map td b{color:var(--teal-dark)}
 .voice-panel p{margin:0;font-size:.9rem;color:var(--muted);line-height:1.45}
 .voice-panel select{width:100%;min-width:0;border:1px solid var(--border);border-radius:10px;padding:9px 10px;background:#fff;font-size:.88rem}
 .voice-panel .vp-status{font-weight:600;color:var(--teal-dark)}
+.vp-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.vp-head h4{font-size:1.05rem;font-weight:750;letter-spacing:-.01em}
+.vp-badge{font-size:.68rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:var(--teal-light);color:var(--teal-dark);border:1px solid var(--border)}
+.vp-seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:4px;border-radius:14px;background:rgba(15,37,46,.06);border:1px solid rgba(15,37,46,.05)}
+.vp-seg button{border:1px solid transparent;background:transparent;border-radius:10px;padding:7px 10px;font-size:.82rem;font-weight:700;color:var(--muted);cursor:pointer;transition:background .2s ease,color .2s ease,box-shadow .2s ease}
+.vp-seg button:hover{color:var(--ink)}
+.vp-seg button.on{background:#fff;color:var(--teal-dark);box-shadow:0 4px 12px rgba(15,44,54,.08)}
+.vp-row{display:grid;gap:6px}
+.vp-row label{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;font-weight:700;color:var(--muted)}
+.vp-row label b{color:var(--teal-dark);font-variant-numeric:tabular-nums}
+.vp-range{width:100%;accent-color:var(--teal);cursor:pointer;height:6px}
+.vp-tip{font-size:.8rem;color:var(--muted);background:var(--teal-soft);border:1px solid var(--teal-light);border-radius:12px;padding:8px 11px;line-height:1.45}
 @media print{.voice-panel,#voice-btn{display:none!important}}
 
 /* prompt cards: the answer tag stays hidden until “reveal” / “Cevapları göster” */
@@ -1464,82 +1476,238 @@ function save() {st.teacher=false; clearTimeout(saveT); saveT = setTimeout(() =>
   const accepts = (val, alts) => alts.split("|").some(a => norm(a) === norm(val));
   const seeded = (arr, seed) => { const a = arr.map((x, i) => [x, i]); let h = 0; for (const c of String(seed)) h = (h * 31 + c.charCodeAt(0)) >>> 0; for (let i = a.length - 1; i > 0; i--) { h = (h * 1103515245 + 12345) >>> 0; const j = h % (i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
-  /* ── speech ──
-     Yerel (internetsiz) İngilizce sesler önce seçilir. Bir ses 2,5 sn içinde başlamazsa ya da hata verirse
-     otomatik olarak sıradaki İngilizce sese geçilir. Öğretmen sağ üstteki “🔊 Ses” panelinden sesi seçip deneyebilir. */
+  /* ── speech (doğal sinirsel tarayıcı sesleri · A2 ses motoru, Kokoro AI olmadan) ──
+     Önce en doğal sinirsel tarayıcı sesleri (Microsoft Natural / Apple Enhanced / Google UK-US) seçilir;
+     internet yoksa yerel İngilizce seslere geçilir. Bir ses 2,6 sn içinde başlamazsa ya da hata verirse sıradaki sese geçilir.
+     Diyaloglarda konuşmacılara farklı sesler verilir. Ses, aksan ve hız sağ üstteki “🔊 Ses” panelinden seçilir. */
   const synth = window.speechSynthesis;
-  const VKEY = "lesson-voice", RATE = 0.8;
-  let voices = [], token = 0;
+  const VKEY = "lesson-voice-v2", RKEY = "lesson-tts-rate-a1", AKEY = "lesson-tts-accent";
+  const DEFAULT_RATE = 0.86, PART_BASE = 0.8;
+
+  const getPref = (k, def) => { try { const v = localStorage.getItem(k); return v === null ? def : v; } catch (e) { return def; } };
+  const setPref = (k, v) => { try { if (v === "" || v === null || v === undefined) localStorage.removeItem(k); else localStorage.setItem(k, String(v)); } catch (e) {} };
+
+  let voices = [], token = 0, keepAliveIv = null, activeStopCb = null;
   const bad = new Set(), keep = [];
-  const rank = v => (v.localService ? 0 : 10) + (/GB/i.test(v.lang) ? 0 : /US/i.test(v.lang) ? 1 : 2);
+
+  const getAccent = () => getPref(AKEY, "gb");
+  const getUserRate = () => { const n = parseFloat(getPref(RKEY, String(DEFAULT_RATE))); return Number.isFinite(n) ? Math.min(1.1, Math.max(0.6, n)) : DEFAULT_RATE; };
+  const savedVoice = () => getPref(VKEY, "");
+
+  const isMaleVoice = v => /\b(male|ryan|george|guy|andrew|brian|daniel|arthur|oliver|christopher|steffan|lewis|michael|david|mark|james|liam|eric|roger|thomas|william)\b/i.test(v.name);
+  const isNoveltyVoice = v => /\b(albert|bad news|bahh|bells|boing|bubbles|cellos|fred|good news|jester|junior|organ|ralph|superstar|trinoids|whisper|wobble|zarvox|espeak)\b/i.test(v.name);
+  const voiceTier = v => {
+    const n = v.name || "";
+    if (isNoveltyVoice(v)) return -1;
+    if (/natural|neural|multilingual|online\s*\(natural\)|premium|enhanced|\bsiri\b/i.test(n)) return 3;
+    if (/google\s+(uk|us)\s+english|wavenet|en-(gb|us)-x-/i.test(n)) return 2;
+    if (/samantha|daniel|serena|karen|moira|tessa|fiona|martha|arthur|hazel|george|susan|libby|sonia|aria|jenny/i.test(n)) return 1;
+    return 0;
+  };
+  const voiceTierLabel = v => {
+    const t = voiceTier(v);
+    if (t >= 3) return "✨ Doğal";
+    if (t === 2) return "🌐 Google Akıcı";
+    if (t === 1) return v.localService ? "💻 Yerel İyi" : "🌐 Akıcı";
+    return v.localService ? "⚙️ Temel Yerel" : "🌐 Çevrimiçi";
+  };
+  const scoreVoice = v => {
+    const acc = getAccent(), offline = navigator.onLine === false;
+    let s = voiceTier(v) * 60;
+    if (s < 0) return -500;
+    if (offline) s += v.localService ? 140 : -120;
+    else s += v.localService ? 0 : 12;
+    if (acc === "gb") s += /en[-_]GB/i.test(v.lang) ? 35 : /en[-_]US/i.test(v.lang) ? 14 : /en[-_](AU|IE|NZ)/i.test(v.lang) ? 8 : 0;
+    else s += /en[-_]US/i.test(v.lang) ? 35 : /en[-_]GB/i.test(v.lang) ? 14 : /en[-_](CA|AU)/i.test(v.lang) ? 8 : 0;
+    if (/\b(sonia|libby|aria|ava|emma|jenny|ryan|andrew|brian|heart|google uk english female)\b/i.test(v.name)) s += 16;
+    if (/\b(david|zira|mark)\b/i.test(v.name) && v.localService) s -= 24;
+    return s;
+  };
+  const sortVoices = list => list.filter(v => /^en/i.test(v.lang) && !isNoveltyVoice(v)).sort((a, b) => scoreVoice(b) - scoreVoice(a));
+
   function loadVoices() {
     let all = []; try { all = synth ? synth.getVoices() : []; } catch (e) {}
-    voices = all.filter(v => /^en/i.test(v.lang)).sort((x, y) => rank(x) - rank(y));
+    voices = sortVoices(all);
     paintVoices();
   }
   if (synth) { loadVoices(); try { synth.addEventListener("voiceschanged", loadVoices); } catch (e) { synth.onvoiceschanged = loadVoices; } }
-  const savedVoice = () => { let n = ""; try { n = localStorage.getItem(VKEY) || ""; } catch (e) {} return n; };
-  function pickVoice(i = 0) {
-    if (!voices.length) { try { voices = (synth ? synth.getVoices() : []).filter(v => /^en/i.test(v.lang)).sort((x, y) => rank(x) - rank(y)); } catch (e) {} }
-    const ok = voices.filter(v => !bad.has(v.name)); if (!ok.length) return null;
-    const c = ok.find(v => v.name === savedVoice());
-    const local = ok.filter(v => v.localService), pool = local.length ? local : ok;
-    const order = c ? [c, ...pool.filter(v => v !== c)] : pool;
-    return order[i % order.length];
+
+  function pickVoice(speaker = 0) {
+    if (!voices.length) { try { voices = sortVoices(synth ? synth.getVoices() : []); } catch (e) {} }
+    const ok = voices.filter(v => !bad.has(v.name));
+    if (!ok.length) return null;
+    const chosen = ok.find(v => v.name === savedVoice());
+    const primary = chosen || ok[0];
+    if (speaker === 0) return primary;
+    const primaryMale = isMaleVoice(primary);
+    const sameAccent = ok.filter(v => v !== primary && v.lang.slice(0, 5).toLowerCase() === primary.lang.slice(0, 5).toLowerCase());
+    const others = sameAccent.length ? sameAccent : ok.filter(v => v !== primary);
+    const opposite = others.filter(v => isMaleVoice(v) !== primaryMale);
+    const roster = [primary, ...opposite, ...others.filter(v => !opposite.includes(v))];
+    return roster[speaker % roster.length] || primary;
   }
-  function stopSpeech() { token++; if (synth) synth.cancel(); }
+
+  function cleanSpeechText(raw) {
+    return String(raw || "")
+      .replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/gu, " ")
+      .replace(/[✓✗🔊🐢🎲👁▶■←→↔]/g, " ")
+      .replace(/\s*·\s*/g, ", ")
+      .replace(/\s*\/\s*/g, ", or ")
+      .replace(/\s*–\s*/g, ", ")
+      .replace(/…/g, "...")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  function splitSentences(text) {
+    const clean = cleanSpeechText(text);
+    if (!clean) return [];
+    if (clean.length <= 165) return [clean];
+    const chunks = clean.split(/(?<=[.!?])\s+/).filter(Boolean);
+    const out = [];
+    for (const c of chunks) {
+      if (out.length && (out[out.length - 1].length + c.length + 1) <= 155) out[out.length - 1] += " " + c;
+      else out.push(c);
+    }
+    return out.length ? out : [clean];
+  }
+
+  /* A1 ekranları yavaş okuma için 0.45–0.85 arası hız verir; bu hızlar panelde seçilen hıza oranlanır. */
+  function effectiveRate(partRate) {
+    const base = getUserRate();
+    if (!partRate) return base;
+    return Math.min(1.2, Math.max(0.42, +(base * (partRate / PART_BASE)).toFixed(2)));
+  }
+
+  function stopSpeech() {
+    token++;
+    clearInterval(keepAliveIv); keepAliveIv = null;
+    if (synth) { try { synth.cancel(); } catch (e) {} }
+    if (activeStopCb) { const cb = activeStopCb; activeStopCb = null; cb(); }
+  }
+
   function noVoiceHelp() {
-    toast(voices.length ? "Ses çıkmadı. Sağ üstteki “🔊 Ses” düğmesinden başka bir İngilizce ses seçip “Dene”ye basın." : "Bu bilgisayarda İngilizce ses yok. Windows Ayarlar → Saat ve dil → Konuşma → Ses ekle → English (United Kingdom veya United States).", 6500);
+    toast(voices.length ? "Ses çıkmadı. Sağ üstteki “🔊 Ses” düğmesinden başka bir ses seçin; en doğal sesler için sayfayı Microsoft Edge’de açın." : "Bu bilgisayarda İngilizce ses yok. Sayfayı Microsoft Edge’de açın ya da Windows Ayarlar → Saat ve dil → Konuşma → Ses ekle → English (United Kingdom veya United States).", 6500);
   }
-  function speak(parts, btn, onLine) {
-    if (!synth) { toast("Bu tarayıcı sesli okumayı desteklemiyor. Edge veya Chrome kullanın.", 4000); return; }
-    if (btn && (synth.speaking || synth.pending)) { stopSpeech(); btn.textContent = btn.dataset.label; if (onLine) onLine(-1); return; }
-    const list = Array.isArray(parts) ? parts : [{ text: parts }];
-    const my = ++token, wasBusy = synth.speaking || synth.pending;
-    synth.cancel();
-    let started = false, ended = false, cur = -1;
-    const finish = () => { if (ended || my !== token) return; ended = true; if (btn) btn.textContent = btn.dataset.label; if (onLine) onLine(-1); };
+
+  function speakBrowser(list, my, btn, onLine, finish) {
+    if (!synth) { finish(); toast("Bu tarayıcı sesli okumayı desteklemiyor. Edge veya Chrome kullanın.", 4000); return; }
+    const queue = [];
+    list.forEach((p, idx) => {
+      const chunks = splitSentences(p.text);
+      chunks.forEach((txt, ci) => queue.push({ text: txt, voice: p.voice || 0, rate: effectiveRate(p.rate), idx, isFirst: ci === 0 }));
+    });
+    if (!queue.length) { finish(); return; }
+    const distinctVoices = new Set(voices.filter(v => !bad.has(v.name)).map(v => v.name)).size;
+    let started = false, cur = -1;
     const run = attempt => {
       if (my !== token) return;
       cur = attempt; started = false;
-      const first = pickVoice(list[0].voice || 0);
-      const retry = v => { if (attempt !== cur) return; if (v && attempt < 4) { bad.add(v.name); synth.cancel(); setTimeout(() => run(attempt + 1), 80); } else { synth.cancel(); finish(); noVoiceHelp(); } };
-      list.forEach((p, i) => {
-        const u = new SpeechSynthesisUtterance(p.text), v = pickVoice(p.voice || 0);
-        if (v) { u.voice = v; u.lang = v.lang; } else u.lang = "en-GB";
-        u.rate = p.rate || RATE; if (p.pitch) u.pitch = p.pitch;
-        u.onstart = () => { if (my !== token || attempt !== cur) return; started = true; if (onLine) onLine(i); };
-        u.onerror = e => { if (my !== token || attempt !== cur || e.error === "interrupted" || e.error === "canceled") return; if (!started) retry(v); else if (i === list.length - 1) finish(); };
-        if (i === list.length - 1) u.onend = () => { if (attempt === cur) finish(); };
+      const first = pickVoice(queue[0].voice);
+      const retry = v => {
+        if (attempt !== cur || my !== token) return;
+        if (v && attempt < 4) { bad.add(v.name); try { synth.cancel(); } catch (e) {} setTimeout(() => run(attempt + 1), 80); }
+        else { try { synth.cancel(); } catch (e) {} finish(); noVoiceHelp(); }
+      };
+      clearInterval(keepAliveIv);
+      keepAliveIv = setInterval(() => { if (my !== token) { clearInterval(keepAliveIv); return; } if (synth.speaking && !synth.paused) { try { synth.resume(); } catch (e) {} } }, 9000);
+      queue.forEach((q, qi) => {
+        const u = new SpeechSynthesisUtterance(q.text), v = pickVoice(q.voice);
+        if (v) { u.voice = v; u.lang = v.lang; } else u.lang = getAccent() === "us" ? "en-US" : "en-GB";
+        u.rate = q.rate;
+        u.pitch = distinctVoices <= 1 && q.voice > 0 ? (q.voice % 2 ? 0.95 : 1.04) : 1.0;
+        u.onstart = () => { if (my !== token || attempt !== cur) return; started = true; if (q.isFirst && onLine) onLine(q.idx); };
+        u.onerror = e => { if (my !== token || attempt !== cur || e.error === "interrupted" || e.error === "canceled") return; if (!started) retry(v); else if (qi === queue.length - 1) finish(); };
+        if (qi === queue.length - 1) u.onend = () => { if (attempt === cur && my === token) finish(); };
         keep.push(u); if (keep.length > 80) keep.splice(0, keep.length - 80);
         try { synth.resume(); } catch (e) {}
         synth.speak(u);
       });
-      setTimeout(() => { if (my === token && attempt === cur && !started && !ended) retry(first); }, 2500);
+      setTimeout(() => { if (my === token && attempt === cur && !started) retry(first); }, 2600);
     };
+    run(0);
+  }
+
+  function speak(parts, btn, onLine) {
+    const busy = !!(synth && (synth.speaking || synth.pending));
+    if (btn && activeStopCb && (busy || btn.textContent === "■ Durdur")) { stopSpeech(); return; }
+    stopSpeech();
+    const list = Array.isArray(parts) ? parts : [{ text: parts }];
+    const my = ++token;
+    let ended = false;
+    const finish = () => {
+      if (ended) return;
+      ended = true;
+      clearInterval(keepAliveIv); keepAliveIv = null;
+      if (activeStopCb === finish) activeStopCb = null;
+      if (btn) btn.textContent = btn.dataset.label;
+      if (onLine) onLine(-1);
+    };
+    activeStopCb = finish;
     if (btn) btn.textContent = "■ Durdur";
-    if (wasBusy) setTimeout(() => run(0), 60); else run(0);
+    setTimeout(() => { if (my === token) speakBrowser(list, my, btn, onLine, finish); }, busy ? 50 : 0);
   }
 
   /* voice panel (🔊 Ses) */
   function paintVoices() {
-    const sel = document.getElementById("voice-select"), stat = document.getElementById("voice-status"); if (!sel || !stat) return;
+    const sel = document.getElementById("voice-select"), stat = document.getElementById("voice-status");
+    const tip = document.getElementById("vp-tip"), badge = document.getElementById("vp-badge");
+    const rateEl = document.getElementById("vp-rate"), rateVal = document.getElementById("vp-rate-val");
+    if (!sel || !stat) return;
+    const acc = getAccent(), rate = getUserRate();
+    if (rateEl) rateEl.value = String(rate);
+    if (rateVal) rateVal.textContent = rate.toFixed(2) + "×";
+    $$("[data-vp-acc]").forEach(b => b.classList.toggle("on", b.dataset.vpAcc === acc));
     const saved = savedVoice();
-    sel.innerHTML = `<option value="">Otomatik (önerilen: yerel İngilizce ses)</option>` + voices.map(v => `<option value="${esc(v.name)}" ${v.name === saved ? "selected" : ""}>${esc(v.name)} · ${esc(v.lang)} · ${v.localService ? "yerel, internetsiz" : "çevrimiçi, internet gerekir"}</option>`).join("");
-    const v = pickVoice(0);
-    stat.textContent = !synth ? "Bu tarayıcı sesli okumayı desteklemiyor." : !voices.length ? "Bu bilgisayarda İngilizce ses bulunamadı. Windows Ayarlar → Saat ve dil → Konuşma → Ses ekle → English." : `Şu an kullanılan ses: ${v ? v.name + (v.localService ? " (yerel)" : " (çevrimiçi)") : "—"} · ${voices.length} İngilizce ses bulundu.`;
+    voices = sortVoices(voices);
+    sel.innerHTML = `<option value="">Otomatik (en doğal İngilizce ses)</option>` + voices.map(v => `<option value="${esc(v.name)}" ${v.name === saved ? "selected" : ""}>${voiceTierLabel(v)} · ${esc(v.name)} (${esc(v.lang)})</option>`).join("");
+    const v = pickVoice(0), tier = v ? voiceTier(v) : 0;
+    if (badge) badge.textContent = tier >= 3 ? "Doğal ses" : tier === 2 ? "Google akıcı" : "Tarayıcı sesi";
+    stat.textContent = !synth ? "Bu tarayıcı sesli okumayı desteklemiyor." : !voices.length ? "Bu bilgisayarda İngilizce ses bulunamadı." : `Aktif: ${v ? v.name + " · " + voiceTierLabel(v) : "—"} · ${voices.length} İngilizce ses`;
+    if (tip) {
+      tip.textContent = tier >= 2
+        ? "Doğal ve akıcı ses etkin. Diyaloglarda farklı konuşmacılar için otomatik olarak farklı sesler seçilir."
+        : "Bu tarayıcıda yalnızca eski yerel sesler görünüyor. Çok daha doğal sesler için sayfayı Microsoft Edge’de açın (doğal sesler internet ister).";
+    }
   }
+
   function buildVoicePanel() {
     const fsb = $("#fs-btn"); if (!fsb || $("#voice-btn")) return;
-    const b = document.createElement("button"); b.className = "pill"; b.id = "voice-btn"; b.type = "button"; b.title = "Okuma sesini seç ve dene"; b.textContent = "🔊 Ses";
+    const b = document.createElement("button"); b.className = "pill"; b.id = "voice-btn"; b.type = "button"; b.title = "Okuma sesini, aksanı ve hızı seç"; b.textContent = "🔊 Ses";
     fsb.parentNode.insertBefore(b, fsb);
     const p = document.createElement("div"); p.className = "voice-panel"; p.id = "voice-panel"; p.hidden = true;
-    p.innerHTML = `<h4>🔊 Okuma sesi</h4><p>İnternetsiz çalışan <b>yerel</b> İngilizce sesler önerilir. 🔊 düğmeleri ses çıkarmıyorsa listeden başka bir ses seçip “Dene”ye basın. Seçim bu bilgisayarda saklanır.</p><select id="voice-select" aria-label="Okuma sesi"></select><div class="row"><button class="btn small primary" id="voice-test" type="button">▶ Dene</button><button class="btn small ghost" id="voice-close" type="button">Kapat</button></div><p class="vp-status" id="voice-status"></p>`;
+    p.innerHTML = `<div class="vp-head"><h4>🔊 Okuma sesi</h4><span class="vp-badge" id="vp-badge">Doğal ses</span></div>
+      <div class="vp-seg" role="group" aria-label="Aksan"><button type="button" data-vp-acc="gb">🇬🇧 İngiliz (UK)</button><button type="button" data-vp-acc="us">🇺🇸 Amerikan (US)</button></div>
+      <div class="vp-row"><label for="voice-select">Ses seçimi</label><select id="voice-select" aria-label="Okuma sesi"></select></div>
+      <div class="vp-row"><label for="vp-rate"><span>Okuma hızı</span><b id="vp-rate-val">0.86×</b></label><input class="vp-range" id="vp-rate" type="range" min="0.60" max="1.10" step="0.02" value="0.86"></div>
+      <div class="row"><button class="btn small primary" id="voice-test" type="button">▶ Sesi dene</button><button class="btn small ghost" id="voice-close" type="button">Kapat</button></div>
+      <p class="vp-status" id="voice-status"></p>
+      <div class="vp-tip" id="vp-tip"></div>`;
     document.body.appendChild(p);
     b.addEventListener("click", () => { loadVoices(); p.hidden = !p.hidden; });
     $("#voice-close").addEventListener("click", () => { p.hidden = true; });
-    $("#voice-select").addEventListener("change", e => { const n = e.target.value; try { if (n) localStorage.setItem(VKEY, n); else localStorage.removeItem(VKEY); } catch (er) {} bad.delete(n); paintVoices(); });
-    $("#voice-test").addEventListener("click", () => { bad.clear(); speak([{ text: "Hello! Nice to meet you. A, B, C. One, two, three." }]); setTimeout(paintVoices, 3000); });
+    document.addEventListener("click", e => { if (!p.hidden && !p.contains(e.target) && e.target !== b) p.hidden = true; });
+    document.addEventListener("keydown", e => { if (e.key === "Escape" && !p.hidden) p.hidden = true; });
+    $$("[data-vp-acc]", p).forEach(btn => btn.addEventListener("click", () => {
+      setPref(AKEY, btn.dataset.vpAcc);
+      setPref(VKEY, "");
+      loadVoices();
+    }));
+    $("#voice-select").addEventListener("change", e => {
+      const n = e.target.value;
+      setPref(VKEY, n); bad.delete(n);
+      paintVoices();
+    });
+    $("#vp-rate").addEventListener("input", e => {
+      setPref(RKEY, e.target.value);
+      const rv = document.getElementById("vp-rate-val");
+      if (rv) rv.textContent = parseFloat(e.target.value).toFixed(2) + "×";
+    });
+    $("#voice-test").addEventListener("click", () => {
+      bad.clear();
+      speak([{ text: "Hello! How much is this scarf? It's ninety-nine lira fifty." }, { text: "That's cheap! I'll take it, please.", voice: 1 }]);
+      setTimeout(paintVoices, 2000);
+    });
     paintVoices();
   }
 
