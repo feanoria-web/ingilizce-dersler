@@ -480,6 +480,35 @@
     "url": "lessons/a2/day-10.html"
   },
   {
+    "id": "a2/day-11",
+    "level": "A2",
+    "title": "İhtiyaç listesi, lokanta ve karşılaştırma",
+    "description": "A2 on birinci ders (15–16 Aralık, iki gün, 4 × 100 dk): ihtiyaç listesi ve need / don't need any, all, most, some, none of, a little, a few, a lot of, and, with ve by ile “ve, ile”, telefonla eve yemek siparişi, fatura ve form okumak, lokantada menüden seçip garsona sipariş vermek, arkadaşlarla istekleri paylaşıp garsona bildirmek, cheaper than, more expensive than, as … as ile ürün karşılaştırmak, the cheapest, the most expensive, very ve too, konser ve sinema bileti almak ve anlamadığını tekrar ettirmek, dükkânlar ve ne sattıkları, meşhur çarşılar, alışveriş tercihleri ve son alınan şey, hayırlı olsun ve güle güle kullan, siparişin durumunu telefonda sormak.",
+    "number": 11,
+    "order": 11,
+    "date": "2026-12-15",
+    "duration": "400 dk",
+    "tags": [
+      "İhtiyaç listesi",
+      "need",
+      "all / none / some",
+      "a little / a few",
+      "and / with / by",
+      "Telefonla sipariş",
+      "Fatura ve form",
+      "Lokanta",
+      "Karşılaştırma",
+      "the most …",
+      "Bilet",
+      "Dükkânlar",
+      "Çarşılar",
+      "Tercihler",
+      "Hayırlı olsun",
+      "Sipariş takibi"
+    ],
+    "url": "lessons/a2/day-11.html"
+  },
+  {
     "id": "a2/practice",
     "level": "A2",
     "title": "Tanışma ve konuşma · Ek çalışma",
@@ -772,6 +801,39 @@
       "Taşınma"
     ],
     "url": "lessons/b1/day-13.html"
+  },
+  {
+    "id": "b1/day-14",
+    "level": "B1",
+    "title": "Taşınmak ve şehirde yol bulmak",
+    "description": "B1 on dördüncü ders, 15–17 Aralık (üç gün, 6 × 100 dk): taşınma kararını since, What … was … ve admittedly ile savunmak, aranan evi a must, a deal-breaker, as long as ve birleşik sıfatlarla tarif etmek, kira sözleşmesinin maddeleri (shall, must be paid, not permitted without written consent), koşullu tekliflerle kira ve nakliye pazarlığı, anlatı zamanlarıyla bir taşınma hikâyesi, used to, be used to ve get used to ile şehirde günlük ulaşım, dolaylı sorularla bilet ve rezervasyon, unless ve provided that ile değişiklik ve iade, aktarma, sözlü ve yazılı güvenlik talimatları, tabelalar, tarifeler ve kalkış panoları, gecikme, iptal ve kayıp eşya anonsları, ulaşım haberleri ve ilanları, kayıp eşya bildirmek, ayrıntılı yol tarifi, telefonla ve internetten randevu almak, ertelemek ve iptal etmek.",
+    "number": 14,
+    "order": 14,
+    "date": "2026-12-15",
+    "duration": "600 dk",
+    "tags": [
+      "Taşınma",
+      "What … was …",
+      "Aradığım ev",
+      "Kira sözleşmesi",
+      "Pazarlık",
+      "Anlatı zamanları",
+      "used to / be used to",
+      "Bilet",
+      "Dolaylı sorular",
+      "İade",
+      "unless / provided that",
+      "Aktarma",
+      "Güvenlik talimatları",
+      "Tabela ve tarife",
+      "Anonslar",
+      "Ulaşım haberleri",
+      "Kayıp eşya",
+      "Yol tarifi",
+      "Randevu",
+      "put off / bring forward"
+    ],
+    "url": "lessons/b1/day-14.html"
   },
   {
     "id": "b1/practice",
