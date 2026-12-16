@@ -1,0 +1,182 @@
+[
+  {
+    "answer": 1,
+    "reasons": [
+      "“What’s your surname?” soyadının ne olduğunu sorar. Burada cevapta soyadının her harfi tek tek söyleniyor.",
+      "“How do you spell your surname?” ‘Soyadını harf harf söyler misin?’ anlamına gelir. K-A-Y-A cevabı, harflerin hangi sırayla yazıldığını gösteriyor.",
+      "“Where” ile yer sorulur. “Where do you live?” sorusuna “In Bursa” gibi bir yer adıyla cevap verilir.",
+      "“Who” ile bir kişinin kim olduğunu sorarsın. Burada istenen bilgi soyadının nasıl yazıldığı."
+    ]
+  },
+  {
+    "answer": 3,
+    "reasons": [
+      "“Niece” kız yeğenindir, yani kendi kardeşinin kızıdır. Ece senin kardeşinin kızı değil.",
+      "“Sister” senin kız kardeşin demek. Cümlede Ece’nin annesi senin teyzen ya da halan.",
+      "“Aunt” teyze veya hala demek. Bu sözcük cümlede Ece’nin annesini anlatıyor.",
+      "“My aunt’s daughter” teyzemin veya halamın kızı demek. Bu kişi senin kuzenindir. “Cousin” hem kız hem erkek kuzen için kullanılır."
+    ]
+  },
+  {
+    "answer": 0,
+    "reasons": [
+      "“Deniz has got two brothers” Deniz’in iki erkek kardeşi olduğunu anlatır. “Deniz” tek kişi olduğu için “has got” kullanılır.",
+      "“Have got” özne “I, you, we, they” olduğunda kullanılır. “Two brothers” çoğul olsa da cümlenin öznesi Deniz.",
+      "“Is” kimlik ya da özellik bildirebilir. “Deniz is a student” diyebilirsin. Burada Deniz’in kaç kardeşi olduğunu söylemek istiyoruz.",
+      "“They are brothers” iki kişinin kardeş olduğunu anlatır. Burada özne tek kişi ve onun iki erkek kardeşi olduğunu belirtmek istiyoruz."
+    ]
+  },
+  {
+    "answer": 2,
+    "reasons": [
+      "İkinci kısımda “is wearing” bugünkü kıyafete uyuyor. İlk kısımda “my sister” tek kişi olduğu için geniş zamanda “wear” fiiline -s eklemelisin.",
+      "“Usually wears” alışkanlığı anlatır. İkinci boşlukta “she wear” kurulamaz. Bugün üzerindeki kıyafeti “she is wearing” ile anlatırız.",
+      "“Usually wears” genellikle ne giydiğini, “is wearing” bugün üzerinde ne olduğunu söyler. “But” bu iki durumu karşılaştırıyor.",
+      "“Is wearing” burada bugünkü kıyafet için ikinci boşluğa uygun. İlk boşlukta alışkanlık için “wears” gerekir. Ayrıca “she wear” özneyle uyuşmaz."
+    ]
+  },
+  {
+    "answer": 2,
+    "reasons": [
+      "“He’s at home” Can’ın evde olduğunu söylüyor. Bu cevap “Where is Can?” sorusuna uyar.",
+      "“He likes tea” Can’ın çayı sevdiğini anlatır. Neyi sevdiğini sormak için “What does Can like?” deriz.",
+      "“What is Can like?” ‘Can nasıl biri?’ anlamında. “Kind and patient” yani nazik ve sabırlı, Can’ın iki kişilik özelliğini veriyor.",
+      "“He’s wearing a hat” şu an ne giydiğini bildirir. Buna uygun soru “What is he wearing?” olur."
+    ]
+  },
+  {
+    "answer": 0,
+    "reasons": [
+      "“On Fridays” her cuma, “at half past six” saat altı buçukta demek. Buluşmanın gününü “on”, saatini “at” ile söylüyoruz.",
+      "“In” aylarla kullanılabilir, örneğin “in May”. “On” burada saatten önce değil, günün önünde olmalı.",
+      "“At” bu cümlede “half past six” ile kullanılmalı. Cuma günleri demek için “on Fridays” gerekir.",
+      "İlk kısımdaki “on Fridays” uygun. “In the evening” gibi günün bir bölümünden söz edebilirsin, ama belirli saati “at half past six” ile söylersin."
+    ]
+  },
+  {
+    "answer": 3,
+    "reasons": [
+      "“Do” ve “don’t” çoğul bir özneyle uyumlu olur. Örneğin “Do your parents work?” Burada “your father” tek kişi.",
+      "“Is your father at home?” gibi bir soruya “No, he isn’t” denebilir. Burada “work” fiiliyle bir rutin soruluyor, yardımcı fiil “does” olmalı.",
+      "“Does your father work?” sorusu iyi kurulmuş. Kısa cevapta da sorudaki yardımcı fiili kullanırız. Olumsuzu “doesn’t” olur.",
+      "“Your father” yerine “he” gelir. Geniş zamanda “Does he work?” diye sorar, “No, he doesn’t” diye cevap veririz. “Work” yalın kalır."
+    ]
+  },
+  {
+    "answer": 1,
+    "reasons": [
+      "“Selfish” bencil demek. Kitaplarını herkesle paylaşması, Elif’in yalnızca kendini düşündüğünü göstermez.",
+      "“Lends her books” kitaplarını ödünç veriyor demek. Herkesle paylaşmaya istekli biri için “generous” yani cömert diyebiliriz.",
+      "“Angry” kızgın demek. Kitaplarını ödünç vermesi Elif’in birine kızdığını gösteren bir davranış değil.",
+      "“Lazy” tembel demek. Cümle Elif’in çalışıp çalışmadığından söz etmiyor, kitaplarını paylaştığını anlatıyor."
+    ]
+  },
+  {
+    "answer": 0,
+    "reasons": [
+      "“Birds” çoğul ve “over there” kuşların uzakta olduğunu gösteriyor. “Those birds” karşıdaki o kuşlar demek.",
+      "“This” yakındaki tek bir şey içindir. Örneğin “this bird” bu kuş demek. Burada birden fazla kuş karşı çatıda.",
+      "“That” uzaklık açısından uygun, ancak tek bir kuş için “that bird” deriz. Birden çok kuş için “those birds” gerekir.",
+      "“It” tekil bir ismin yerini alır. Örneğin “Look at it!” diyebilirsin. “It birds” şeklinde çoğul bir ismin önüne gelmez."
+    ]
+  },
+  {
+    "answer": 2,
+    "reasons": [
+      "“Have” ile aynı bilgiyi “We have a sofa” şeklinde verebilirsin. Bu cümle “There” ile başlıyor ve odada ne bulunduğunu soruyor.",
+      "“Two chairs” çoğul, ama burada kanepenin yerini tarif ediyor. Kaç tane kanepe var? Bir tane. Bu yüzden “There is” gerekiyor.",
+      "“There is a sofa” bir kanepe var demek. “Between the two chairs” ise bu tek kanepenin nerede olduğunu anlatıyor.",
+      "“Has” ile “Our living room has a sofa” diyebilirsin. “There” ile bir kanepenin varlığını anlatırken “There is” kullanılır."
+    ]
+  },
+  {
+    "answer": 1,
+    "reasons": [
+      "“Inside the bank” bankanın içinde demek. Kafeye ulaşmak için yolun karşısına geçmek gerekiyor.",
+      "“Directly across the road from it” yolun tam karşısında demek. Aynı konumu daha kısa biçimde “opposite the bank” diye anlatabiliriz.",
+      "“Behind the bank” bankanın arkasında demek. Burada kafe ile banka yolun iki karşı tarafında.",
+      "“Between” iki şeyin arasını anlatır. Örneğin “between the bank and the school” banka ile okul arasında demek. Burada karşıdaki kafe tarif ediliyor."
+    ]
+  },
+  {
+    "answer": 3,
+    "reasons": [
+      "“Pass” bir yerin önünden geçmeyi anlatır. “Pass the bank” bankayı geç demek. Sola yönelmek için “turn left” gerekir.",
+      "“Cross” bir yolun karşısına geçmek demek. “Cross the street” diyebilirsin. Bu yönergede ikinci ışıkta yön değiştirmen isteniyor.",
+      "“Take the second left” ikinci soldan dön demek. Bu kalıpta “the second left” bir sokağı belirtir. Boşluktan sonra yalnız “left” var.",
+      "“Turn left” sola dön demek. “At the second traffic light” bu dönüşü nerede yapacağını söylüyor."
+    ]
+  },
+  {
+    "answer": 2,
+    "reasons": [
+      "“A duck” ördek demek. İngilizcede ördek sesi “quack” diye yazılır. Bu hayvanın tüyleri vardır.",
+      "“A horse” at demek. At kişner ve İngilizcede bu ses “neigh” diye yazılır. Burada yün veren hayvan soruluyor.",
+      "“Wool” yün demek. Koyundan yün elde edilir ve koyunun sesi İngilizcede “baa” diye yazılır. İki ipucu da “a sheep” seçeneğine uyuyor.",
+      "“A hen” tavuk demek. Tavuk yumurta verir ve sesi İngilizcede “cluck” diye yazılır. Sorudaki “baa” sesi koyuna ait."
+    ]
+  },
+  {
+    "answer": 0,
+    "reasons": [
+      "“Nasıl yürümeliyiz?” sorusuna “carefully” yani dikkatlice diye cevap veririz. Zemin ıslak olduğu için “Please walk carefully” uygun bir uyarı.",
+      "“Careful” dikkatli anlamında bir sıfattır. “Be careful!” diyebilirsin. “Walk” eylemini nitelemek için “carefully” zarfına ihtiyacın var.",
+      "“Care” özen anlamında bir isim olabilir. Örneğin “walk with care” dikkatle yürü demek. Tek başına “walk care” bu anlamı vermez.",
+      "“Careless” dikkatsiz demek ve bir sıfattır. Islak zeminde istenen davranış dikkatli yürümek. Bunu “walk carefully” ile anlatırız."
+    ]
+  },
+  {
+    "answer": 3,
+    "reasons": [
+      "“Don’t have to” yapmak zorunda değilsin anlamında. Bu ifade seçimi sana bırakır. Tabelaysa çimlerin üzerine basmayı yasaklıyor.",
+      "“Should” bir tavsiye verir. “You should walk on the grass” çimlerde yürümeni önerir ve tabela tam tersini söylüyor.",
+      "“Can” burada izin anlamına gelir. “You can walk on the grass” diyerek çimlerde yürümeye izin vermiş olursun.",
+      "“Keep off the grass” çimlere basmayın demek. “You mustn’t walk on the grass” aynı yasağı tam bir cümleyle anlatıyor."
+    ]
+  },
+  {
+    "answer": 1,
+    "reasons": [
+      "“Must pay” ödeme yapmak zorundalar demek. “Free for children” ifadesi çocuklardan ücret alınmadığını bildiriyor.",
+      "“Free” burada ücretsiz demek. Çocukların giriş için ödeme yapması gerekmiyor. Bu yüzden “They don’t have to pay” diyoruz.",
+      "“Should pay” ödeme yapmaları yerinde olur anlamında bir tavsiye. Cümlede çocuklara ücretsiz giriş hakkı tanındığı söyleniyor.",
+      "“Can’t afford to pay” ücreti karşılayacak paraları yok demek. Çocukların maddi durumunu bilmiyoruz, yalnızca biletin ücretsiz olduğunu biliyoruz."
+    ]
+  },
+  {
+    "answer": 2,
+    "reasons": [
+      "“Was” geçmiş zamana uyar. Ancak “There was one visitor” tek bir ziyaretçiyi anlatır. “Six visitors” çoğul olduğu için “were” gerekir.",
+      "“There are six visitors” şu anda altı ziyaretçi olduğunu söyler. “Yesterday” dünü anlattığı için “are” yerine “were” kullanılır.",
+      "“Yesterday” geçmiş zamanı, “six visitors” çoğulu gösteriyor. “There were only six visitors” dün yalnızca altı ziyaretçi vardı demek.",
+      "“There is” şu an var olan tek bir şeyi anlatır. Örneğin “There is one visitor.” Sorudaki ziyaretçiler altı kişi ve zaman dün."
+    ]
+  },
+  {
+    "answer": 0,
+    "reasons": [
+      "“Last Tuesday” geçen salı demek. Geçmişte tamamlanan ziyaret için “When did you visit…?” diye sorarız. “Did” geçmiş zamanı gösterdiği için “visit” yalın kalır.",
+      "“When do you visit…?” düzenli olarak ne zaman ziyaret ettiğini sorar. “Last Tuesday” belirli bir geçmiş ziyaretin tarihini veriyor.",
+      "“Were” ile “When were you at the museum?” diye sorabilirsin. Boşluktan sonra “you visit” geldiği için burada “did” gerekir.",
+      "“Have you visited…?” kalıbında “visit” fiili “visited” olur. Burada hem fiil yalın hem de cevap belirli bir geçmiş günü veriyor."
+    ]
+  },
+  {
+    "answer": 3,
+    "reasons": [
+      "“We look” genel bir durumu veya alışkanlığı anlatır. “Our guide started” geçmişteki bir olayı bildiriyor. O sırada ne yaptığımız soruluyor.",
+      "“We are looking” şu anda bakıyoruz demek. Rehber konuşmaya geçmişte başladığı için o anda süren eylemi “were looking” ile veririz.",
+      "“Was looking” tekil bir özneyle kullanılabilir. Örneğin “She was looking” o bakıyordu demek. “We” öznesiyle “were” gerekir.",
+      "“We were looking at the old photos” eski fotoğraflara bakıyorduk demek. Biz hâlâ fotoğraflara bakarken rehber konuşmaya başladı."
+    ]
+  },
+  {
+    "answer": 1,
+    "reasons": [
+      "“I can’t read” şu anda okuyamıyorum demek. Oysa cümlenin sonunda “I can read very well now” diyerek bugün iyi okuyabildiğini söylüyor.",
+      "“When I was five” beş yaşındayken demek. “I couldn’t read” o yaşta okuyamadığını, “I can read now” ise artık okuyabildiğini anlatıyor.",
+      "“I don’t read” genellikle okumam demek. Bu ifade şu anki bir alışkanlığı anlatır. Soruda beş yaşındaki okuma becerisi söz konusu.",
+      "“I am not read” okuyamıyorum anlamına gelmez. Şu an okumuyorum demek için “I am not reading” denir. Geçmişteki beceri için “couldn’t read” gerekir."
+    ]
+  }
+]

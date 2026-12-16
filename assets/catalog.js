@@ -510,6 +510,22 @@ window.LESSON_CATALOG = [
     "url": "lessons/a2/day-11.html"
   },
   {
+    "id": "a2/general-exam",
+    "level": "A2",
+    "title": "A2 İngilizce sınavı · Açıklamalı çözümler",
+    "description": "40 soruluk sınavı çöz, her şıkkın gerekçesini incele ve kısa bir e-posta yaz. Ayrıca 10 Doğru/Yanlış sorusuyla tekrar yapabilir veya sınavı tahtada açabilirsin.",
+    "number": null,
+    "order": 11.5,
+    "date": "2026-12-16",
+    "duration": "60 dk",
+    "tags": [
+      "Genel tekrar",
+      "Doğru / Yanlış",
+      "Yazma"
+    ],
+    "url": "lessons/a2/general-exam.html"
+  },
+  {
     "id": "a2/practice",
     "level": "A2",
     "title": "Tanışma ve konuşma · Ek çalışma",

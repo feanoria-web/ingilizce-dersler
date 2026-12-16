@@ -17,7 +17,11 @@ export function instrumentAssessments(source, relativePath = 'index.html') {
     html = html.replace(before, after);
     coverage.hooks.push(name);
   };
-  if (html.includes('function bindChoice(el, o, s, k, correct)')) {
+  if (file === 'lessons/a2/general-exam.html') {
+    coverage.family = 'a2-exam';
+    hook('exam-choice', 'st.answers[id] = selected;', 'st.answers[id] = selected; window.EnglishAssessment?.choice(id,item,item.o,selected,item.a,st.attempt);');
+    hook('exam-explanation', 'st.explained.add(id);', 'st.explained.add(id); window.EnglishAssessment?.help?.(id,"answer");');
+  } else if (html.includes('function bindChoice(el, o, s, k, correct)')) {
     coverage.family = 'component-lessons';
     hook('instant-choice', 'st.choices[key(s, k, i)] = +b.dataset.j; save(); paint();', 'st.choices[key(s, k, i)] = +b.dataset.j; save(); paint(); if(window.EnglishAssessment?.choice(key(s,k,i),o.items[i],o.items[i].o||o.options,+b.dataset.j,correct(o.items[i])))window.EnglishAssessment?.help?.(key(s,k,i),"answer");');
     hook('gap-fill', 'const good = accepts(inp.value, it.a[+inp.dataset.j]);', 'const good = accepts(inp.value, it.a[+inp.dataset.j]); if(window.EnglishAssessment?.result(key(s,k,+q.dataset.i,+inp.dataset.j),it.q,inp.value,it.a[+inp.dataset.j],good))window.EnglishAssessment?.help?.(key(s,k,+q.dataset.i,+inp.dataset.j),"answer");');

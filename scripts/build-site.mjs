@@ -3,6 +3,7 @@ import { buildCatalog } from './build-catalog.mjs';
 import { buildPwa } from './build-pwa.mjs';
 import { buildMobile } from './build-mobile.mjs';
 import { buildB1Day09 } from './build-b1-day09.mjs';
+import { buildA2Exam } from './build-a2-exam.mjs';
 try {
   if(process.env.CI==='true'){
     const {readFile}=await import('node:fs/promises');
@@ -11,6 +12,7 @@ try {
   }
   await buildYds();
   await buildB1Day09();
+  await buildA2Exam();
   await buildCatalog({output:'_site'});
   await buildPwa();
   await buildMobile();
