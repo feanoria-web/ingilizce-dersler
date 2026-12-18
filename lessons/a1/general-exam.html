@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="teacher-guides" content="student-only-v1">
+<title>A1 sınav hazırlığı · Hüdavendigar</title>
+<script type="application/json" id="lesson-meta">
+{
+  "title": "A1 sınav hazırlığı · Açıklamalı çözümler",
+  "description": "1–12. derslerden 40 soruluk sınav hazırlığı: her şıkkın Türkçe gerekçesini incele, kısa bir paragraf yaz. Ayrıca 10 Doğru/Yanlış sorusuyla tekrar yapabilir veya soruları tahtada açabilirsin.",
+  "number": null,
+  "order": 12.5,
+  "date": "2026-12-18",
+  "duration": 60,
+  "tags": [
+    "Sınav hazırlığı",
+    "Genel tekrar",
+    "Doğru / Yanlış",
+    "Yazma"
+  ],
+  "wordLookup": false
+}
+</script>
+<style>*{box-sizing:border-box}
+:root{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:#1d1d22;background:#f5f5f7;--blue:#0667de;--muted:#555765;--line:#e2e3e9}
+body{margin:0;font-size:17px;line-height:1.45;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+[hidden]{display:none!important}
+h1,h2,p{margin:0;letter-spacing:-.02em}h1,h2{line-height:1.14;font-weight:660;letter-spacing:-.04em;text-wrap:balance}
+button,a,select,input{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button,select,.back{display:inline-flex;align-items:center;justify-content:center;gap:.48em;border:0;background:#efeff3;color:inherit;border-radius:99px;padding:10px 19px;font-weight:560;letter-spacing:-.015em;min-height:44px;text-decoration:none}
+button:focus-visible,a:focus-visible,select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid #2c7cea;outline-offset:3px}
+button:disabled{opacity:.45;cursor:default}button:not(:disabled):active{transform:scale(.98)}
+svg{width:1.3em;height:1.3em;stroke:currentColor;stroke-width:1.85;fill:none;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.mast,.tools,#clock,#controls,.inline,.row{display:flex;align-items:center;gap:12px}
+.mast{position:relative;justify-content:space-between;background:#fff;border-bottom:1px solid var(--line);padding:9px 4vw;font-size:15px;min-height:64px}
+.brand{font-weight:600;letter-spacing:-.025em;position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap}
+.back{color:#075fc2;background:none;padding:0 5px;gap:1px}
+#full,#prev{padding:0;width:44px}#time{font-size:23px;font-variant-numeric:tabular-nums}
+.primary,#next{background:var(--blue);color:#fff}
+#main{width:min(94%,1120px);margin:auto;padding:4vh 20px}
+body.home{background:radial-gradient(ellipse 44% 28% at 50% 17%,#ebf4ff88,transparent),#fff}
+.home #main{text-align:center;max-width:950px;padding:4vh 16px}
+.emblem{display:inline-block;font:bold clamp(100px,19vh,185px)/.96 Arial;letter-spacing:-.09em;padding:0 .12em .045em .04em;
+background:radial-gradient(ellipse at 90% 95%,#ff8d54,transparent 33%),radial-gradient(ellipse at 91% 58%,#ec5ad1,transparent 45%),linear-gradient(145deg,#74f4ff 5%,#0571f5 36%,#5446ea 60%,#bf5fff 88%);color:transparent;background-clip:text;filter:drop-shadow(0 6px 8px #4951ff14)}
+.home h1{font-size:clamp(40px,min(6vw,8vh),86px);letter-spacing:-.058em;margin-top:5px}
+.home .lede{font-size:clamp(18px,2.5vh,25px);color:var(--muted);margin:14px auto 3.6vh}
+.modes{display:flex;gap:4px;padding:5px;background:#f0f0f4;max-width:650px;margin:auto;border-radius:99px}
+.modes button{flex:1;padding-inline:5px;background:none;color:#555768}
+.modes [aria-pressed=true]{background:white;color:var(--blue);box-shadow:0 1px 6px #20234a22}
+.copy{margin:2.5vh auto 1.8vh;max-width:620px;font-size:18px;min-height:2.9em}
+.inline{justify-content:center;flex-wrap:wrap}
+label{cursor:pointer}.inline label{display:flex;align-items:center;gap:9px;color:var(--muted);font-size:16px}
+input[type=checkbox]{appearance:none;background:#9c9fab;width:43px;height:26px;padding:3px;margin:0;border-radius:20px}
+input:checked{background:var(--blue)}
+input:before{content:"";display:block;width:20px;height:20px;border-radius:50%;background:white;transition:transform .2s;box-shadow:0 1px 4px #0003}
+input:checked:before{transform:translateX(17px)}
+#begin{font-size:20px;padding:14px 28px;margin:2.3vh 0 0}
+.link{font-size:16px;background:none;color:#075fc2}
+.kicker{color:#0962bd;font-size:clamp(16px,1.4vw,22px);font-weight:620}
+.row{justify-content:space-between;flex-wrap:wrap;margin-bottom:16px}
+.progress{height:5px;background:#e2e5ed;border-radius:8px;margin-bottom:clamp(18px,3vh,38px)}
+.progress i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#0071e3,#7659e9);transition:width .25s}
+.sub{color:var(--muted);font-size:16px;font-variant-numeric:tabular-nums}
+.question h1{font-size:clamp(31px,3.2vw,54px);line-height:1.22;margin-bottom:24px;white-space:pre-line}
+.reading-text,.paper,dialog,.result{background:white;border-radius:24px;padding:clamp(18px,2.2vw,35px);box-shadow:0 3px 15px #1c2d4705}
+.reading-text{margin-bottom:22px;font-size:clamp(19px,1.6vw,25px);line-height:1.52;letter-spacing:-.014em}
+.reading-text strong{display:block;color:#6a4aba;font-size:.85em;margin-bottom:6px}
+.instruction{color:var(--muted);margin:0 0 12px}
+.answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.option{font-size:clamp(21px,1.9vw,30px);min-width:0;min-height:88px;background:#fff;border:2px solid transparent;box-shadow:0 2px 10px #29324206;padding:.75em;border-radius:20px;text-align:left;justify-content:flex-start;gap:.65em;line-height:1.25;overflow-wrap:anywhere}
+.badge{font:650 .78em/1 Arial;flex:none;display:inline-grid;place-items:center;width:2em;height:2em;border-radius:50%;background:#edf3ff;color:#1361c5}
+.option.pick{border-color:#1872e5;background:#f4f9ff}
+.pick .badge{background:var(--blue);color:white}
+.option.right{border-color:#138355;background:#ebfaf2}.right .badge,.good{background:#08794f;color:#fff}
+.option.wrong{border-color:#cf4455;background:#fff2f3}.wrong .badge,.bad{background:#b82742;color:#fff}
+.option .tag{font-size:.63em;margin-left:auto;color:#135c44;white-space:nowrap}.wrong .tag{color:#ad1d35}
+.option[aria-disabled=true]{cursor:default}
+.actions{margin-top:24px;display:flex;justify-content:flex-end;gap:12px;align-items:center;flex-wrap:wrap}
+.actions button{font-size:18px;padding:12px 22px}
+.feedback{margin-top:20px;scroll-margin:20px}
+.feedback h2{font-size:clamp(23px,2.1vw,32px);margin-bottom:14px}
+.feedback h2.ok{color:#066743}.feedback h2.no{color:#aa1535}
+.reason{font-size:clamp(17px,1.4vw,23px);line-height:1.5}
+.reason+.reason{margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}
+.reason strong{display:block;margin-bottom:5px}
+.reason b{display:inline-block;font-size:.8em;padding:.24em .7em;border-radius:2em;margin-right:.6em}
+details{margin-top:18px}summary{cursor:pointer;color:#065fbf;font-weight:600;padding:10px 0;min-height:44px}
+#controls{justify-content:center;background:#fffffff5;backdrop-filter:blur(15px);border-top:1px solid var(--line);padding:12px 15px max(12px,env(safe-area-inset-bottom));position:sticky;bottom:0}
+#screen-select{max-width:43vw}#next{min-width:120px}
+dialog{border:none;text-align:center;max-width:min(92vw,520px);color:#1b1b20}
+dialog::backdrop{background:#11182a65;backdrop-filter:blur(5px)}
+dialog p{margin:20px 0}
+#shade{max-width:none;max-height:none;width:100vw;height:100dvh;border-radius:0;color:white;background:#121316;align-content:center}
+#shade h2{font-size:clamp(35px,6vw,100px)}
+.result{text-align:center}.result h1{font-size:clamp(36px,4vw,64px);margin-bottom:.25em}
+.result .score{font-size:clamp(48px,7vw,96px);line-height:1.2;font-weight:700;letter-spacing:-.07em;color:#0065d3}
+.result p{font-size:19px;color:var(--muted);margin:14px 0}
+.result .inline{margin-top:20px}
+.numbers{max-width:700px;margin:22px auto;display:grid;grid-template-columns:repeat(10,1fr);gap:9px}
+.numbers button{border-radius:14px;padding:0}
+.write h1{font-size:clamp(34px,4vw,64px);margin-bottom:.4em}
+.write p,.write li{font-size:clamp(18px,1.55vw,26px);margin:.32em 0}
+.write textarea{resize:vertical;display:block;width:100%;margin:20px 0 6px;padding:1em;min-height:10em;border:1px solid #c5c7d4;border-radius:18px;font:inherit;color:inherit}
+.board .brand,.active .brand{display:none}
+.board #main{width:92%;max-width:none;zoom:var(--fit,1);padding-block:2vh}
+.board .question h1{font-size:min(4.25vw,7vh)}
+.board .option{font-size:min(2.75vw,4.7vh);cursor:default}
+.board .reading-text{font-size:min(2.12vw,3.65vh);line-height:1.33}
+.board .write p,.board .write li{font-size:min(2vw,3.6vh)}
+.board .kicker{font-size:min(2vw,3.6vh)}
+@media (hover:hover){button:not(:disabled):not([aria-disabled=true]):hover,select:hover{filter:brightness(.96)}.option:not([aria-disabled=true]):hover{border-color:#3974c8}}
+@media(prefers-reduced-motion:no-preference){.feedback,.home .emblem{animation:rise .25s ease-out}@keyframes rise{from{opacity:0;transform:translateY(6px)}}}
+@media(max-width:800px){
+.brand{display:none}.mast{padding:7px 12px}.mast,.tools,#clock{gap:6px;flex-wrap:wrap}.mast button{padding:8px 11px}
+.modes button{font-size:15px;padding:8px 4px;gap:5px}.modes svg{display:none}
+.home .lede{margin-bottom:22px}.copy{font-size:16px}.home #main{padding-block:22px}
+#main,.board #main{width:100%;padding:22px 15px}
+.row{gap:5px;margin-bottom:12px}.sub{font-size:14px}
+.answers{grid-template-columns:1fr;gap:10px}
+.option,.board .option{min-height:62px;font-size:20px;border-radius:16px}
+.question h1,.board .question h1{font-size:clamp(26px,5.5vw,35px);margin-bottom:19px}
+.board .kicker{font-size:16px}.board .reading-text,.board .write p,.board .write li{font-size:19px}
+#controls{gap:8px;padding-inline:10px}#controls button,#screen-select{font-size:16px;padding:9px 12px}#next{min-width:90px}
+.numbers{grid-template-columns:repeat(5,1fr);gap:7px}
+.actions{margin-top:15px}.actions .primary{width:100%}
+}
+@media(max-width:420px){.modes button{font-size:14px}.tools{margin-left:auto}.home h1{font-size:38px}.modes{gap:0}.option{flex-wrap:wrap}.option .answer-label{flex:1}.option .tag{max-width:6em;white-space:normal}}
+</style>
+</head>
+<body>
+<header class="mast">
+  <a href="../../index.html#A1" class="back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>A1 dersleri</a>
+  <span class="brand">Hüdavendigar Sosyal Gelişim Merkezi</span>
+  <div class="tools">
+    <div id="clock" hidden><strong id="time">60:00</strong><button id="pause">Duraklat</button><button id="curtain">Perde</button></div>
+    <button id="menu" hidden>Menü</button>
+    <button id="full" title="Tam ekran (F)" aria-label="Tam ekran"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>
+  </div>
+</header>
+<main id="main"></main>
+<footer id="controls" hidden>
+  <button id="prev" aria-label="Önceki sayfa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+  <select id="screen-select" aria-label="Soruya git"></select>
+  <button id="next">İleri</button>
+</footer>
+<dialog id="shade"><h2>Perde kapalı</h2><p id="shade-info"></p><button id="uncover" class="primary">Ekranı aç</button></dialog>
+<dialog id="restart"><h2>Baştan başlansın mı?</h2><p>Bu bölümdeki yanıtların ve puanın sıfırlanacak.</p><form method="dialog"><button value="cancel">Vazgeç</button><button value="reset" class="primary">Yeniden başla</button></form></dialog>
+<script>const LESSON = {"passageTitle":"Nora's Saturday","passage":"My name is Nora Grant. I'm from Edinburgh, in Scotland, but now I live in Bursa with my husband, Tom, and our son, Leo. I'm thirty-four and I'm a nurse. Leo is seven. I don't work on Saturdays. I usually get up at nine o'clock and we have a big breakfast together. Then we go to the market. Last Saturday we bought apples, cheese and bread, and Leo chose a red scarf. It was only ninety lira! In the afternoon it was rainy, so we stayed at home. Tom cooked dinner and I read a book. Leo can't read very well yet, but he loves drawing animals.","screens":[{"id":"a1-q1","step":1,"block":1,"title":"Tanışma ve kişisel bilgiler","reading":false,"sections":[{"type":"mcq","items":[{"q":"A: Hi, I'm Tom. Nice to meet you.   B: ___","o":["I'm fine, thanks.","Nice to meet you, too.","See you tomorrow.","Yes, I am."],"a":1,"reasons":["“I'm fine, thanks.” “How are you?” (Nasılsın?) sorusunun cevabıdır. Tom nasıl olduğunu sormuyor, tanıştığına memnun olduğunu söylüyor.","“Nice to meet you.” (Tanıştığıma memnun oldum.) sözüne “Nice to meet you, too.” (Ben de memnun oldum.) diye karşılık verilir. “too” = ben de.","“See you tomorrow.” (Yarın görüşürüz.) vedalaşırken söylenir. Burada iki kişi yeni tanışıyor, ayrılmıyor.","“Yes, I am.” bir soruya verilen kısa cevaptır, ör. “Are you a student?” Tom bir soru sormadı."]}]}]},{"id":"a1-q2","step":2,"block":1,"title":"Tanışma ve kişisel bilgiler","reading":false,"sections":[{"type":"mcq","items":[{"q":"A: How do you spell your surname?   B: ___","o":["It's Brown.","I'm twenty-five.","B-R-O-W-N.","In Manchester."],"a":2,"reasons":["“It's Brown.” soyadının ne olduğunu söyler; “What's your surname?” sorusunun cevabıdır. “spell” ise harf harf söylemeyi ister.","“I'm twenty-five.” yaşını söyler; “How old are you?” sorusunun cevabıdır. Burada yaş sorulmuyor.","“How do you spell …?” “… nasıl yazılır, harf harf söyler misin?” demektir. B-R-O-W-N cevabı soyadını harf harf veriyor.","“In Manchester.” bir yer söyler; “Where do you live?” sorusuna uyar. Soruda yer sorulmuyor."]}]}]},{"id":"a1-q3","step":3,"block":1,"title":"Tanışma ve kişisel bilgiler","reading":false,"sections":[{"type":"mcq","items":[{"q":"There are ___ students in our class. (10 + 8)","o":["eighteen","eighty","eight","eighteenth"],"a":0,"reasons":["10 + 8 = 18 → “eighteen”. 13–19 arası sayılar “-teen” ile biter: thirteen, fourteen … eighteen, nineteen.","“eighty” 80 demektir (8 × 10). “-ty” ile biten sayılar onlarcadır: twenty, thirty … eighty.","“eight” yalnızca 8 demektir. 10 + 8 işleminin sonucu 18 olur.","“eighteenth” sıra sayısıdır: on sekizinci (ör. the eighteenth of May). Öğrenci sayısını söylerken normal sayı kullanılır."]}]}]},{"id":"a1-q4","step":4,"block":1,"title":"Tanışma ve kişisel bilgiler","reading":false,"sections":[{"type":"mcq","items":[{"q":"A: Where are you from?   B: I'm from Japan. I'm ___.","o":["Japan","Japanese","Japanish","from Japanese"],"a":1,"reasons":["“Japan” ülkenin adıdır. “I'm from Japan.” denir ama “I'm Japan.” denmez; milliyet için “Japanese” kullanılır.","Ülke: Japan → milliyet: Japanese. Türkiye → Turkish, Italy → Italian, China → Chinese gibi. “I'm Japanese.” = Japonum.","“Japanish” diye bir kelime yoktur. -ish eki bazı milliyetlerde vardır (English, Turkish, Spanish) ama Japonya için “Japanese” denir.","“from” bir ülke adıyla kullanılır: “from Japan”. Milliyet sözcüğü “from” almaz: “I'm Japanese.”"]}]}]},{"id":"a1-q5","step":5,"block":1,"title":"Tanışma ve kişisel bilgiler","reading":false,"sections":[{"type":"mcq","items":[{"q":"My sister ___ a nurse. She works at a hospital.","o":["am","are","is","be"],"a":2,"reasons":["“am” yalnızca “I” ile kullanılır: I am a student. “My sister” ise “she” demektir.","“are” you, we, they ile kullanılır: They are nurses. “My sister” tek kişi, yani “she”.","“My sister” = she. he / she / it ile “is” kullanılır: She is a nurse. = Kız kardeşim hemşire.","“be” fiilin yalın hâlidir; cümlede çekimli hâli gerekir: am, is ya da are."]}]}]},{"id":"a1-q6","step":6,"block":1,"title":"Okul, saat ve günlük hayat","reading":false,"sections":[{"type":"mcq","items":[{"q":"It's 7.45. What time is it?","o":["It's quarter past seven.","It's half past seven.","It's seven forty-five past.","It's quarter to eight."],"a":3,"reasons":["“quarter past seven” 7.15 demektir: yediyi çeyrek geçiyor. 7.45'te ise sekize çeyrek var.","“half past seven” 7.30 demektir: yedi buçuk. Saat ise 7.45.","“seven forty-five past” yanlış bir yapı. 7.45 için “seven forty-five” ya da “quarter to eight” denir; sona “past” eklenmez.","7.45'te saat sekize on beş dakika vardır: “quarter to eight” (sekize çeyrek var). “seven forty-five” da doğru olurdu."]}]}]},{"id":"a1-q7","step":7,"block":1,"title":"Okul, saat ve günlük hayat","reading":false,"sections":[{"type":"mcq","items":[{"q":"Today is Monday. Tomorrow is ___.","o":["Sunday","Wednesday","Tuesday","Saturday"],"a":2,"reasons":["“Sunday” (pazar) pazartesiden önceki gündür, yani “yesterday” (dün) olur.","“Wednesday” (çarşamba) pazartesiden iki gün sonradır: “the day after tomorrow” (yarından sonraki gün).","Monday (pazartesi) → Tuesday (salı). “Tomorrow” yarın demek; pazartesiden sonraki gün salıdır.","“Saturday” cumartesidir, hafta sonunun ilk günü. Pazartesiden hemen sonra gelmez."]}]}]},{"id":"a1-q8","step":8,"block":1,"title":"Okul, saat ve günlük hayat","reading":false,"sections":[{"type":"mcq","items":[{"q":"Mr Brown ___ up at seven o'clock every morning.","o":["get","gets","getting","is get"],"a":1,"reasons":["“get” I, you, we, they ile kullanılır. Mr Brown = he; geniş zamanda he / she / it ile fiile -s eklenir.","Her sabah yapılan bir iş geniş zamanla anlatılır. Özne “he” olduğu için fiil -s alır: He gets up at seven.","“getting” tek başına çekimli bir fiil değildir. “is getting” olsaydı şu anı anlatırdı; burada “every morning” bir alışkanlık.","“is get” diye bir yapı yoktur. Geniş zamanda “is” kullanılmaz: He gets up."]}]}]},{"id":"a1-q9","step":9,"block":1,"title":"Okul, saat ve günlük hayat","reading":false,"sections":[{"type":"mcq","items":[{"q":"I ___ drink coffee. I hate it! (0%)","o":["always","usually","sometimes","never"],"a":3,"reasons":["“always” her zaman demektir (100%). Kahveden nefret eden biri her zaman kahve içmez.","“usually” genellikle demektir (yaklaşık 80%). Cümlede “I hate it!” var; hiç içmiyor.","“sometimes” bazen demektir (yaklaşık 50%). 0% ise hiç anlamına gelir.","“never” hiçbir zaman demektir (0%). I never drink coffee. = Asla kahve içmem. “I hate it!” cümlesine de uyuyor."]}]}]},{"id":"a1-q10","step":10,"block":1,"title":"Okul, saat ve günlük hayat","reading":false,"sections":[{"type":"mcq","items":[{"q":"You don't know the word “ruler”. You ask your teacher: ___","o":["What does “ruler” mean?","Open your books, please.","Can I go out?","Be quiet, please."],"a":0,"reasons":["“What does … mean?” “… ne demek?” diye bir kelimenin anlamını sorar. Bilmediğin kelimeyi öğretmene böyle sorarsın.","“Open your books, please.” bir sınıf komutudur; öğretmen öğrencilere söyler. Kelimenin anlamını sormaz.","“Can I go out?” dışarı çıkmak için izin ister. Burada bir kelimenin anlamını öğrenmek istiyorsun.","“Be quiet, please.” sessiz olun demektir; öğretmen sınıfa söyler. Anlam soran bir cümle değildir."]}]}]},{"id":"a1-q11","step":11,"block":1,"title":"Aile, meslekler ve sahiplik","reading":false,"sections":[{"type":"mcq","items":[{"q":"My mother's brother is my ___.","o":["uncle","aunt","cousin","grandfather"],"a":0,"reasons":["Annemin erkek kardeşi dayımdır. İngilizcede amca ve dayı için aynı kelime kullanılır: “uncle”.","“aunt” teyze, hala ya da yenge demektir; bir kadındır. Soruda ise “brother” (erkek kardeş) var.","“cousin” kuzen demek: amcanın, dayının, teyzenin ya da halanın çocuğu. Annenin kardeşi kuzenin değildir.","“grandfather” dede demektir: annenin ya da babanın babası. Annenin erkek kardeşi değildir."]}]}]},{"id":"a1-q12","step":12,"block":1,"title":"Aile, meslekler ve sahiplik","reading":false,"sections":[{"type":"mcq","items":[{"q":"This is ___ car. It's new and red. (Tom'un arabası)","o":["Tom","Toms","Tom's","Tom is"],"a":2,"reasons":["“Tom car” sahipliği göstermez. İngilizcede sahiplik için isme 's eklenir: Tom's car.","“Toms” çoğul gibi görünür ve kesme işareti (') yok. Sahiplik için 's gerekir: Tom's.","Sahiplik için isme 's eklenir: Tom's car = Tom'un arabası. Aynı şekilde: my sister's bag, Anna's phone.","“Tom is car” “Tom arabadır” gibi anlamsız bir cümle olur. Burada “Tom'un” demek istiyoruz: Tom's."]}]}]},{"id":"a1-q13","step":13,"block":1,"title":"Aile, meslekler ve sahiplik","reading":false,"sections":[{"type":"mcq","items":[{"q":"A: What does your father do?   B: ___","o":["He's fine, thanks.","He's a bus driver.","He's at home now.","He's fifty-two."],"a":1,"reasons":["“He's fine, thanks.” “How is your father?” (Baban nasıl?) sorusunun cevabıdır.","“What does he do?” “Ne iş yapar?” demektir; meslek sorar. “He's a bus driver.” = Otobüs şoförü.","“He's at home now.” nerede olduğunu söyler; “Where is your father?” sorusunun cevabıdır.","“He's fifty-two.” yaşını söyler; “How old is your father?” sorusunun cevabıdır."]}]}]},{"id":"a1-q14","step":14,"block":1,"title":"Aile, meslekler ve sahiplik","reading":false,"sections":[{"type":"mcq","items":[{"q":"Look at ___ birds on that roof! (çoğul ve uzakta)","o":["this","that","these","those"],"a":3,"reasons":["“this” yakındaki tek bir şey için kullanılır: this bird. Kuşlar ise çok ve uzakta.","“that” uzaktaki tek bir şey için kullanılır: that bird. Oysa “birds” çoğul.","“these” yakındaki birden fazla şey için kullanılır: these books (elimdeki kitaplar). Kuşlar uzaktaki çatıda.","Uzaktaki birden fazla şey için “those” kullanılır: those birds = şu kuşlar. Yakın: this / these, uzak: that / those."]}]}]},{"id":"a1-q15","step":15,"block":1,"title":"Aile, meslekler ve sahiplik","reading":false,"sections":[{"type":"mcq","items":[{"q":"A: ___ do you live?   B: In Osmangazi, near the city centre.","o":["What","Where","Who","When"],"a":1,"reasons":["“What” ne demektir; bir şeyi sorar: What do you do? Cevap bir yer olduğuna göre yer sorusu gerekir.","“Where” nerede demektir. Cevap bir yer: In Osmangazi. → Where do you live? = Nerede yaşıyorsun?","“Who” kim demektir; bir kişiyi sorar: Who is your teacher? Cevapta kişi değil yer var.","“When” ne zaman demektir; cevabı bir zaman olur: On Monday. / At six. Burada cevap bir yer."]}]}]},{"id":"a1-q16","step":16,"block":1,"title":"Geçmiş zaman ve Atatürk","reading":false,"sections":[{"type":"mcq","items":[{"q":"Last night we ___ at the cinema. The film was great!","o":["was","are","were","did"],"a":2,"reasons":["“was” I, he, she, it ile kullanılır: I was at home. Özne “we” olduğu için “were” gerekir.","“are” şimdiki zamandır; “Last night” (dün gece) ise geçmişi gösterir.","Geçmiş zamanda we, you, they ile “were” kullanılır: We were at the cinema. = Sinemadaydık.","“did” yardımcı fiildir; soru ve olumsuz cümlede kullanılır: Did you go? Yer bildirirken “be” fiili (were) gerekir."]}]}]},{"id":"a1-q17","step":17,"block":1,"title":"Geçmiş zaman ve Atatürk","reading":false,"sections":[{"type":"mcq","items":[{"q":"Last summer we ___ to Antalya by bus.","o":["go","goes","going","went"],"a":3,"reasons":["“go” geniş zamandır: We go to school every day. “Last summer” ise geçmişi gösteriyor.","“goes” he / she / it ile geniş zamandır. Hem özne “we” hem de zaman geçmiş.","“going” tek başına çekimli bir fiil değildir; “are going” gibi yardımcı fiil ister. Burada geçmiş zaman lazım.","“go” düzensiz bir fiildir; geçmiş hâli “went” olur. Last summer we went to Antalya. = Geçen yaz Antalya'ya gittik."]}]}]},{"id":"a1-q18","step":18,"block":1,"title":"Geçmiş zaman ve Atatürk","reading":false,"sections":[{"type":"mcq","items":[{"q":"A: ___ you visit your grandmother last weekend?   B: Yes, I did.","o":["Do","Did","Were","Was"],"a":1,"reasons":["“Do” geniş zaman sorusudur: Do you visit her every week? “last weekend” ise geçmişi gösteriyor.","Geçmiş zaman sorusu “Did + özne + yalın fiil” ile kurulur: Did you visit …? Cevap da “Yes, I did.”","“Were you …?” “be” fiiliyle kurulur: Were you at home? Cümlede “visit” gibi bir fiil varsa “Did” gerekir.","“Was” I, he, she, it ile kullanılır ve başka fiil almaz. “Was you” da yanlıştır; “you” ile “were” kullanılır."]}]}]},{"id":"a1-q19","step":19,"block":1,"title":"Geçmiş zaman ve Atatürk","reading":false,"sections":[{"type":"mcq","items":[{"q":"Mustafa Kemal Atatürk ___ born in Thessaloniki in 1881.","o":["was","is","were","did"],"a":0,"reasons":["“be born” (doğmak) geçmişte “was / were born” olur. Atatürk tek kişi (he) → He was born in 1881. = 1881'de doğdu.","“is” şimdiki zamandır. 1881 geçmişte bir tarih, bu yüzden geçmiş hâli gerekir.","“were” we, you, they ile kullanılır. Atatürk tek kişi; “he” ile “was” kullanılır.","“did” yardımcı fiildir ve “born” ile kullanılmaz. Doğum için her zaman “was / were born” denir."]}]}]},{"id":"a1-q20","step":20,"block":1,"title":"Sıfatlar, vücut ve görünüş","reading":false,"sections":[{"type":"mcq","items":[{"q":"An elephant is ___ than a horse.","o":["big","bigger","biggest","more big"],"a":1,"reasons":["“big” tek başına karşılaştırma yapmaz. “than” (-den daha) varsa sıfat -er alır: bigger than.","Kısa sıfatlar karşılaştırmada -er alır: big → bigger (g iki kez yazılır). An elephant is bigger than a horse. = Fil attan büyüktür.","“biggest” en büyük demektir (the biggest) ve “than” ile kullanılmaz. Burada iki hayvanı karşılaştırıyoruz.","“more” uzun sıfatlarla kullanılır: more beautiful. “big” kısa bir sıfattır; “bigger” olur."]}]}]},{"id":"a1-q21","step":21,"block":1,"title":"Sıfatlar, vücut ve görünüş","reading":false,"sections":[{"type":"mcq","items":[{"q":"A: What's the matter?   B: ___","o":["I've got a headache.","I'm a nurse.","It's on the table.","I like apples."],"a":0,"reasons":["“What's the matter?” “Neyin var, ne oldu?” demektir. “I've got a headache.” (Başım ağrıyor.) bir rahatsızlığı anlatır.","“I'm a nurse.” meslek söyler; “What do you do?” sorusunun cevabıdır.","“It's on the table.” bir eşyanın yerini söyler; “Where is my phone?” gibi bir soruya uyar.","“I like apples.” neyi sevdiğini söyler; “What fruit do you like?” sorusuna uyar."]}]}]},{"id":"a1-q22","step":22,"block":1,"title":"Sıfatlar, vücut ve görünüş","reading":false,"sections":[{"type":"mcq","items":[{"q":"This isn't my umbrella. It's ___. (Anna'nın, yani onun)","o":["she","her","hers","him"],"a":2,"reasons":["“she” öznedir: She is my friend. Cümlenin sonunda “onunki” anlamı gerekiyor.","“her” bir isimden önce gelir: her umbrella. Arkasında isim yoksa “hers” kullanılır.","“hers” = onunki (kız / kadın). İsim tekrar edilmez: It's her umbrella. = It's hers. I – my – mine, she – her – hers.","“him” erkek için nesne zamiridir: I know him. Burada Anna'dan, yani bir kadından söz ediyoruz."]}]}]},{"id":"a1-q23","step":23,"block":1,"title":"Sıfatlar, vücut ve görünüş","reading":false,"sections":[{"type":"mcq","items":[{"q":"She has got long curly hair and she always ___ glasses.","o":["wear","is wear","wearing","wears"],"a":3,"reasons":["“wear” I, you, we, they ile kullanılır. Özne “she” olduğu için geniş zamanda fiil -s alır.","“is wear” diye bir yapı yoktur. Ya “wears” (her zaman) ya da “is wearing” (şu an) denir.","“wearing” tek başına fiil olamaz; “is wearing” gibi yardımcı fiil ister. “always” ile geniş zaman kullanılır.","“always” alışkanlık bildirir, bu yüzden geniş zaman kullanılır. Özne “she” → wears. She always wears glasses. = Hep gözlük takar."]}]}]},{"id":"a1-q24","step":24,"block":1,"title":"Kıyafet, yiyecek ve ev","reading":false,"sections":[{"type":"mcq","items":[{"q":"Look! Mr Lee ___ a blue jacket today.","o":["wears","is wearing","wear","are wearing"],"a":1,"reasons":["“wears” alışkanlığı anlatır: He usually wears a suit. “Look!” ve “today” ise şu anda gördüğümüz bir durumu gösteriyor.","Şu anda üzerinde olan kıyafet için “is / are wearing” kullanılır. Look! He is wearing a blue jacket. = Bak! Mavi ceket giyiyor.","“wear” I, you, we, they ile kullanılır ve alışkanlık bildirir. Özne tek kişi ve durum şu an.","“are wearing” you, we, they ile kullanılır. Mr Lee tek kişi (he) → is wearing."]}]}]},{"id":"a1-q25","step":25,"block":1,"title":"Kıyafet, yiyecek ve ev","reading":false,"sections":[{"type":"mcq","items":[{"q":"There ___ two bedrooms and a big kitchen in my flat.","o":["are","is","am","be"],"a":0,"reasons":["“There are” çoğul isimlerle kullanılır: There are two bedrooms. İlk isim “two bedrooms” çoğul olduğu için “are” gerekir.","“There is” tekil isimle kullanılır: There is a kitchen. Burada önce “two bedrooms” geliyor, yani çoğul.","“am” yalnızca “I” ile kullanılır: I am at home. “There” ile kullanılmaz.","“be” yalın hâldir; cümlede çekimli hâli gerekir: There is / There are."]}]}]},{"id":"a1-q26","step":26,"block":1,"title":"Kıyafet, yiyecek ve ev","reading":false,"sections":[{"type":"mcq","items":[{"q":"We haven't got ___ milk. Can you buy some?","o":["some","a","any","many"],"a":2,"reasons":["“some” genellikle olumlu cümlede kullanılır: We've got some milk. Bu cümle ise olumsuz (haven't got).","“a” tek ve sayılabilen isimle kullanılır: a bottle, an egg. “milk” sayılamayan bir isimdir.","Olumsuz cümlelerde ve sorularda “any” kullanılır: We haven't got any milk. = Hiç sütümüz yok.","“many” sayılabilen çoğul isimlerle kullanılır: many eggs. “milk” sayılamaz; ayrıca burada “hiç” anlamı gerekiyor."]}]}]},{"id":"a1-q27","step":27,"block":1,"title":"Kıyafet, yiyecek ve ev","reading":false,"sections":[{"type":"mcq","items":[{"q":"A: How ___ apples do you want?   B: Six, please.","o":["much","old","often","many"],"a":3,"reasons":["“How much” sayılamayan isimlerle kullanılır: How much water? / How much is it? “apples” ise sayılabilen ve çoğul.","“How old” yaşı sorar: How old are you? Burada elma sayısı soruluyor.","“How often” sıklığı sorar: How often do you go swimming? Cevap “Six” ise bir miktar.","Sayılabilen çoğul isimlerin sayısı “How many” ile sorulur: How many apples? — Six. = Kaç elma? — Altı."]}]}]},{"id":"a1-q28","step":28,"block":1,"title":"Kıyafet, yiyecek ve ev","reading":false,"sections":[{"type":"mcq","items":[{"q":"A: What would you like?   B: ___","o":["I'd like a cheese sandwich, please.","I like.","Yes, I would.","It's forty lira."],"a":0,"reasons":["“What would you like?” (Ne alırsınız?) kafede sipariş sorusudur. Kibar cevap: “I'd like …, please.” = … istiyorum, lütfen.","“I like.” yarım bir cümledir; “like” fiilinden sonra ne sevdiğini söylemek gerekir. Ayrıca soru bir sipariş istiyor.","“Yes, I would.” evet / hayır sorusuna cevaptır: Would you like some tea? Bu soru “What” ile başlıyor; cevap bir şey olmalı.","“It's forty lira.” bir fiyatı söyler; “How much is it?” sorusunun cevabıdır."]}]}]},{"id":"a1-q29","step":29,"block":1,"title":"Kıyafet, yiyecek ve ev","reading":false,"sections":[{"type":"mcq","items":[{"q":"The cat is sleeping ___ the table. (masanın altında)","o":["on","next","under","between"],"a":2,"reasons":["“on” üstünde demektir: The book is on the table. Kedi ise masanın altında.","“next” tek başına kullanılmaz; “next to” (yanında) denir. Ayrıca kedi masanın altında.","“under” altında demektir. The cat is under the table. = Kedi masanın altında.","“between” iki şeyin arasında demektir: between the chair and the sofa. Burada tek bir eşya var."]}]}]},{"id":"a1-q30","step":30,"block":1,"title":"Tarihler, hava ve hobiler","reading":false,"sections":[{"type":"mcq","items":[{"q":"My birthday is ___ the third of March.","o":["in","at","by","on"],"a":3,"reasons":["“in” ay, mevsim ve yıllarla kullanılır: in March, in winter, in 2026. Tam bir tarih varsa “on” gerekir.","“at” saatlerle kullanılır: at six o'clock, at noon. Burada ise bir tarih var.","“by” burada anlam vermez; “by bus” (otobüsle) gibi kullanılır. Tarihten önce “on” gelir.","Gün ve tarihlerden önce “on” kullanılır: on Monday, on the third of March, on my birthday."]}]}]},{"id":"a1-q31","step":31,"block":1,"title":"Tarihler, hava ve hobiler","reading":false,"sections":[{"type":"mcq","items":[{"q":"December, January and February are the ___ months in Türkiye.","o":["summer","winter","spring","autumn"],"a":1,"reasons":["“summer” yaz demek: June, July, August. Aralık, ocak ve şubat ise soğuk aylardır.","Türkiye'de aralık, ocak ve şubat kış aylarıdır: winter. Kar ve soğuk hava bu aylarda olur.","“spring” ilkbahar demek: March, April, May.","“autumn” sonbahar demek: September, October, November."]}]}]},{"id":"a1-q32","step":32,"block":1,"title":"Tarihler, hava ve hobiler","reading":false,"sections":[{"type":"mcq","items":[{"q":"I love ___ books in the evening.","o":["reading","read","reads","to reading"],"a":0,"reasons":["love / like / hate fiillerinden sonra fiil genellikle -ing alır: I love reading. = Okumayı çok severim.","“love” ve “read” iki çekimli fiil olarak yan yana gelemez. İkinci fiil -ing alır: love reading.","“reads” he / she ile geniş zamandır. “love” fiilinden sonra -ing kullanılır.","“to reading” yanlış bir yapı. “love reading” ya da “love to read” denir; ikisi birden olmaz."]}]}]},{"id":"a1-q33","step":33,"block":1,"title":"Tarihler, hava ve hobiler","reading":false,"sections":[{"type":"mcq","items":[{"q":"It's ___ today. Take your umbrella!","o":["sunny","hot","dry","rainy"],"a":3,"reasons":["“sunny” güneşli demektir. Güneşli bir günde şemsiyeye (umbrella) gerek yok.","“hot” sıcak demektir. Şemsiye yağmurdan korur, sıcaktan değil.","“dry” kuru demektir; yağmurun olmadığını anlatır. Şemsiye gerekmez.","“rainy” yağmurlu demektir. Yağmurlu bir günde şemsiyeni alırsın: Take your umbrella!"]}]}]},{"id":"a1-q34","step":34,"block":1,"title":"Alışveriş ve günlük dil","reading":false,"sections":[{"type":"mcq","items":[{"q":"Penguins are birds, but they ___ fly.","o":["can't","can","don't can","aren't"],"a":0,"reasons":["“can't” (cannot) yapamamak demektir. Penguenler kuştur ama uçamazlar: They can't fly. “but” zıtlık gösteriyor.","“can” yapabilmek demektir. “but” (ama) zıt bir bilgi getiriyor; penguenler uçamaz.","“don't can” diye bir yapı yoktur. “can” olumsuzda “do” almaz: can't / cannot.","“aren't” “be” fiilinin olumsuzudur: They aren't fish. “fly” fiiliyle yeteneği anlatmak için “can't” gerekir."]}]}]},{"id":"a1-q35","step":35,"block":1,"title":"Alışveriş ve günlük dil","reading":false,"sections":[{"type":"mcq","items":[{"q":"A: Excuse me, how much ___ these shoes?   B: They're nine hundred lira.","o":["is","does","are","do"],"a":2,"reasons":["“How much is …?” tekil bir şey için kullanılır: How much is this bag? “these shoes” ise çoğul.","“does” yardımcı fiildir: How much does it cost? “cost” fiili olmadan “How much does these shoes” yanlış olur.","Çoğul şeylerin fiyatı “How much are …?” ile sorulur: How much are these shoes? — They're … Cevaptaki “They're” de çoğul.","“do” ile soru kurmak için başka bir fiil gerekir: How much do they cost? Burada fiil yok; “are” gerekir."]}]}]},{"id":"a1-q36","step":36,"block":1,"title":"Okuma","reading":true,"sections":[{"type":"mcq","items":[{"q":"Where is Nora from?","o":["Bursa","England","Scotland","Ireland"],"a":2,"reasons":["Nora şimdi Bursa'da yaşıyor (now I live in Bursa) ama oralı değil. “from” geldiği yeri sorar.","Metinde England (İngiltere) geçmiyor. Edinburgh, İskoçya'da bir şehirdir.","Metin: “I'm from Edinburgh, in Scotland.” Edinburgh İskoçya'da bir şehir, yani Nora İskoçyalı.","Metinde Ireland (İrlanda) geçmiyor. Doğru yer metnin ilk cümlelerinde: Edinburgh, in Scotland."]}]}]},{"id":"a1-q37","step":37,"block":1,"title":"Okuma","reading":true,"sections":[{"type":"mcq","items":[{"q":"What is Nora's job?","o":["She's a teacher.","She's a doctor.","She's a cook.","She's a nurse."],"a":3,"reasons":["Metinde öğretmenlikten söz edilmiyor. Nora mesleğini “I'm a nurse.” diye söylüyor.","“doctor” doktor demektir. Nora ise hastanede çalışan bir hemşire: nurse.","Akşam yemeğini Tom yaptı (Tom cooked dinner) ama bu bir meslek bilgisi değil. Nora hemşire.","Metin: “I'm thirty-four and I'm a nurse.” Nora hemşire. Meslek sorusu: What does she do? / What's her job?"]}]}]},{"id":"a1-q38","step":38,"block":1,"title":"Okuma","reading":true,"sections":[{"type":"mcq","items":[{"q":"What time does Nora usually get up on Saturdays?","o":["At seven o'clock.","At nine o'clock.","At half past nine.","At noon."],"a":1,"reasons":["Yedi sayısı metinde Leo'nun yaşı için geçiyor: Leo is seven. Kalkış saati değil.","Metin: “I usually get up at nine o'clock.” Nora cumartesileri genellikle saat dokuzda kalkıyor.","“half past nine” 9.30 demektir. Metinde “at nine o'clock” yazıyor, buçuk değil.","“At noon” öğlen saat 12 demektir. Metinde böyle bir saat yok."]}]}]},{"id":"a1-q39","step":39,"block":1,"title":"Okuma","reading":true,"sections":[{"type":"mcq","items":[{"q":"How much was Leo's scarf?","o":["₺90","₺19","₺9","₺900"],"a":0,"reasons":["Metin: “It was only ninety lira!” ninety = 90. “-ty” ile biten sayılar onlarcadır.","₺19 “nineteen lira” olurdu. Metinde “ninety” (90) yazıyor; -teen ile -ty'yi karıştırma.","₺9 “nine lira” olurdu. Metindeki sayı “ninety”, yani 90.","₺900 “nine hundred lira” olurdu. Metinde “only ninety lira” deniyor; “only” ucuz olduğunu gösteriyor."]}]}]},{"id":"a1-q40","step":40,"block":1,"title":"Okuma","reading":true,"sections":[{"type":"mcq","items":[{"q":"Which sentence is TRUE?","o":["Leo can read very well.","Tom read a book in the afternoon.","Nora works on Saturdays.","The family stayed at home in the afternoon."],"a":3,"reasons":["Metin: “Leo can't read very well yet.” Leo henüz iyi okuyamıyor; bu cümle yanlış.","Kitabı Nora okudu: “Tom cooked dinner and I read a book.” Tom ise akşam yemeğini yaptı.","Metin: “I don't work on Saturdays.” Nora cumartesi günleri çalışmıyor.","Metin: “In the afternoon it was rainy, so we stayed at home.” Öğleden sonra yağmur yağdı ve evde kaldılar."]}]}]},{"id":"a1-tf1","step":1,"block":1,"title":"Günlük alışkanlıklar","reading":false,"sections":[{"type":"mcq","items":[{"q":"Tom always has tea at breakfast. So Tom drinks tea every morning.","o":["Doğru","Yanlış"],"a":0,"reasons":["“always” her zaman demektir. Her kahvaltıda çay içiyorsa her sabah çay içer; ifade doğru.","“always” kelimesini gözden kaçırma: always = her zaman. Her kahvaltıda çay içen biri her sabah çay içer."]}]}]},{"id":"a1-tf2","step":2,"block":1,"title":"Saat","reading":false,"sections":[{"type":"mcq","items":[{"q":"It's half past six. This means the time is 6.30.","o":["Doğru","Yanlış"],"a":0,"reasons":["“half past six” altıyı yarım saat geçiyor demektir: 6.30. İfade doğru.","“half” yarım demektir; “half past six” 6.30 olur. 5.30 ya da 6.15 değildir."]}]}]},{"id":"a1-tf3","step":3,"block":1,"title":"Aile","reading":false,"sections":[{"type":"mcq","items":[{"q":"My father's sister is my uncle.","o":["Doğru","Yanlış"],"a":1,"reasons":["“uncle” erkek bir akrabadır: amca ya da dayı. Babanın kız kardeşi ise bir kadın.","Babanın kız kardeşi halandır: aunt. “uncle” amca ya da dayı demektir; bu yüzden ifade yanlış."]}]}]},{"id":"a1-tf4","step":4,"block":1,"title":"Geçmiş zaman","reading":false,"sections":[{"type":"mcq","items":[{"q":"“Went” is the past form of “go”.","o":["Doğru","Yanlış"],"a":0,"reasons":["“go” düzensiz bir fiildir: go → went. I went to school yesterday. İfade doğru.","Düzenli fiiller -ed alır ama “go” düzensizdir; “goed” denmez, “went” denir. İfade doğru."]}]}]},{"id":"a1-tf5","step":5,"block":1,"title":"Karşılaştırma","reading":false,"sections":[{"type":"mcq","items":[{"q":"A mouse is bigger than a cat.","o":["Doğru","Yanlış"],"a":1,"reasons":["Fare kediden küçüktür. Doğru cümle: A mouse is smaller than a cat.","Fare kediden büyük değil, küçüktür: A cat is bigger than a mouse. Bu yüzden ifade yanlış."]}]}]},{"id":"a1-tf6","step":6,"block":1,"title":"There is / There are","reading":false,"sections":[{"type":"mcq","items":[{"q":"“There is two chairs in the room.” is a correct sentence.","o":["Doğru","Yanlış"],"a":1,"reasons":["“two chairs” çoğul olduğu için “There is” uymaz. Doğrusu: There are two chairs in the room.","Çoğul isimlerle “There are” kullanılır: There are two chairs. “There is” tekil içindir: There is a chair."]}]}]},{"id":"a1-tf7","step":7,"block":1,"title":"Önemli günler","reading":false,"sections":[{"type":"mcq","items":[{"q":"23 April is National Sovereignty and Children's Day in Türkiye.","o":["Doğru","Yanlış"],"a":0,"reasons":["23 Nisan Ulusal Egemenlik ve Çocuk Bayramı'dır. 1920'de bu tarihte Türkiye Büyük Millet Meclisi açıldı. İfade doğru.","23 Nisan gerçekten Ulusal Egemenlik ve Çocuk Bayramı'dır; Atatürk bu bayramı çocuklara armağan etti."]}]}]},{"id":"a1-tf8","step":8,"block":1,"title":"can / can't","reading":false,"sections":[{"type":"mcq","items":[{"q":"“Can you swim? — Yes, I can.” is a correct short answer.","o":["Doğru","Yanlış"],"a":0,"reasons":["“Can you …?” sorusuna kısa cevap “Yes, I can.” ya da “No, I can't.” olur. İfade doğru.","Kısa cevapta sorudaki yardımcı fiil tekrar edilir: Can you …? → Yes, I can. Bu cevap doğru."]}]}]},{"id":"a1-tf9","step":9,"block":1,"title":"Okuma","reading":true,"sections":[{"type":"mcq","items":[{"q":"Nora has got two children.","o":["Doğru","Yanlış"],"a":1,"reasons":["Metinde yalnızca bir çocuk var: “our son, Leo”. Nora'nın iki çocuğu yok.","Metinde “our son, Leo” yazıyor; Nora'nın bir oğlu var. İki çocuk demek yanlış."]}]}]},{"id":"a1-tf10","step":10,"block":1,"title":"Okuma","reading":true,"sections":[{"type":"mcq","items":[{"q":"Last Saturday the family bought cheese at the market.","o":["Doğru","Yanlış"],"a":0,"reasons":["Metin: “Last Saturday we bought apples, cheese and bread.” Peynir de aldılar; ifade doğru.","Metinde peynir açıkça geçiyor: apples, cheese and bread. Bu yüzden “Yanlış” cevabı doğru değil."]}]}]},{"id":"a1-writing","title":"All about me","block":1,"step":41,"sections":[]}]};</script>
+<script>
+(() => {
+  'use strict';
+  const S = LESSON.screens;
+  const $ = id => document.getElementById(id);
+  const main = $('main'), jump = $('screen-select');
+  const escape = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+  const arrow = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>';
+  const key = screen => screen.id;
+  const timer = { end:0, left:0 };
+  const modes = {
+    test:['Sınav','Her soruda bir şık seç ve cevabını kontrol et. İlk kontrolün puana yansır. Her şıkkın neden doğru ya da yanlış olduğunu Türkçe okuyabilirsin. Yazma bölümünü öğretmenin değerlendirir.','Hazırlığa başla'],
+    binary:['Doğru / Yanlış','10 ifadeyi değerlendir. Her cevabın açıklamasını oku. Bu alıştırma sınav puanını etkilemez.','Tekrara başla'],
+    board:['Tahta','Cevaplarını kâğıda yaz. Tahtada çözümler gizli kalır. Öğretmen ok tuşlarıyla ilerler, P ile perdeyi açar veya kapatır.','Tahtada başlat']
+  };
+  const sessions = new Map();
+  let mode='test', st={idx:-1}, minutes=60;
+  const isBoard=()=>mode==='board';
+  const isTF=()=>mode==='binary';
+  function sequence(kind){
+    return kind==='binary' ? S.slice(40,50) : S.slice(0,40);
+  }
+  function sessionKey(){return mode}
+  function create(){
+    return {idx:-1,pos:0,list:sequence(mode),answers:{},drafts:{},explained:new Set(),writing:'',
+      attempt:'a1-'+Date.now(),left:minutes*60};
+  }
+  const validChoice = value => Number.isInteger(value);
+  function itemFor(screen){return screen.sections[0].items[0]}
+  function score(state){
+    const answered=state.list.filter(s=>validChoice(state.answers[s.id]));
+    const correct=answered.filter(s=>state.answers[s.id]===itemFor(s).a).length;
+    return {correct,wrong:answered.length-correct,blank:state.list.length-answered.length};
+  }
+  function chrome(home){
+    document.body.classList.toggle('home',home);
+    document.body.classList.toggle('active',!home);
+    document.body.classList.toggle('board',!home&&isBoard());
+    $('clock').hidden=home||!isBoard();
+    $('menu').hidden=home;
+    $('controls').hidden=home;
+    main.style.setProperty('--fit',1);
+  }
+  function home(){
+    if(timer.end)pauseBoard();
+    if(isBoard() && st.list)st.left=timer.left;
+    st={idx:-1};
+    chrome(true);
+    jump.replaceChildren();
+    const saved=sessions.get(sessionKey());
+    main.innerHTML=`
+      <div class="emblem" aria-hidden="true">A1</div>
+      <h1 aria-label="A1 sınav hazırlığı">Sınav hazırlığı</h1>
+      <p class="lede">1–12. dersler · 40 soru · 80 puan　/　Yazma · 20 puan</p>
+      <div role="group" class="modes" aria-label="Çalışma biçimi">${Object.keys(modes).map(m=>`<button data-mode="${m}" aria-pressed="${m===mode}">${modes[m][0]}</button>`).join('')}</div>
+      <p class="copy">${modes[mode][1]}</p>
+      <div class="inline">
+        ${isBoard()?`<label>Süre <select id="duration" ${saved?'disabled':''}>${[45,60,75,90].map(x=>`<option value="${x}" ${x===(saved?.minutes||minutes)?'selected':''}>${x} dk</option>`).join('')}</select></label>`:''}
+      </div>
+      <button id="begin" class="primary">${saved?'Devam et':modes[mode][2]} ${arrow}</button>
+      ${saved?'<div><button class="link" id="fresh">Baştan başla</button></div>':''}`;
+    main.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{mode=b.dataset.mode;home();main.querySelector('[aria-pressed=true]').focus({preventScroll:true})});
+    if($('duration'))$('duration').onchange=e=>{minutes=+e.target.value};
+    $('begin').onclick=start;
+    if(saved)$('fresh').onclick=resetPrompt;
+    window.scrollTo(0,0);
+  }
+  function start(){
+    const saved=sessions.get(sessionKey());
+    st=saved||create();
+    if(!saved)st.minutes=minutes;
+    sessions.set(sessionKey(),st);
+    chrome(false);
+    jump.replaceChildren();
+    for(const [pos,s] of st.list.entries())jump.add(new Option((isTF()?'İfade ':'Soru ')+(pos+1),S.indexOf(s)));
+    if(!isTF())jump.add(new Option('Yazma',50));
+    jump.add(new Option(isBoard()?'Son kontrol':'Sonuçlar',51));
+    if(isBoard()){
+      timer.left=st.left;
+      timer.end=timer.left ? Date.now()+timer.left*1000 : 0;
+      tick();
+    }
+    show(st.pos);
+  }
+  function resetPrompt(){
+    $('restart').returnValue='cancel';
+    $('restart').showModal();
+  }
+  function show(pos){
+    const count=st.list.length, end=count+(isTF()?0:1);
+    if(pos<0||pos>end)return;
+    st.pos=pos;
+    const screen=st.list[pos];
+    st.idx=screen?S.indexOf(screen):pos===end?51:50;
+    jump.selectedIndex=pos;
+    $('prev').disabled=pos===0;
+    $('next').disabled=pos===end;
+    $('next').textContent=pos===end?'Son':pos===end-1?(isBoard()?'Kontrol':'Sonuçlar'):pos===count-1?'Yazma':'İleri';
+    if(screen)question(screen);
+    else if(pos===end)results();
+    else writing();
+    fit();
+    window.scrollTo(0,0);
+  }
+  const B = {
+    mcq(el,section,screen){
+      if(isBoard())return;
+      el.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>{
+        if(validChoice(st.answers[screen.id]))return;
+        st.drafts[screen.id]=Number(b.dataset.choice);
+        el.querySelectorAll('[data-choice]').forEach(btn=>{
+          btn.classList.toggle('pick',btn===b);
+          btn.setAttribute('aria-pressed',String(btn===b));
+        });
+        $('check').disabled=false;
+      });
+      if($('check'))$('check').onclick=()=>check(screen);
+    }
+  };
+  function check(screen){
+    if(isBoard()||screen!==st.list[st.pos])return;
+    const id=key(screen),item=itemFor(screen),selected=st.drafts[id];
+    if(validChoice(st.answers[id])||!validChoice(selected)||!item.o[selected])return;
+    st.answers[id] = selected;
+    question(screen);
+    if(!st.explained.has(id)){
+      st.explained.add(id);
+    }
+    const feedback=$('feedback');
+    if(feedback.getBoundingClientRect().bottom>innerHeight-$('controls').offsetHeight)
+      feedback.scrollIntoView({block:'start'});
+    feedback.focus({preventScroll:true});
+  }
+  function explanation(item,selected){
+    const right=item.a===selected;
+    const label=i=>isTF()?item.o[i]:'ABCD'[i]+' · '+item.o[i];
+    const reason=i=>`<div class="reason"><strong><b class="${i===item.a?'good':'bad'}">${i===item.a?'Doğru':'Yanlış'}</b>${escape(label(i))}${i===selected?' · Seçimin':''}</strong>${escape(item.reasons[i])}</div>`;
+    const other=item.o.map((_,i)=>i).filter(i=>i!==selected&&i!==item.a);
+    return `<section id="feedback" role="status" tabindex="-1" class="feedback paper">
+      <h2 class="${right?'ok':'no'}">${right?'Doğru cevap!':isTF()?'Yanlış cevap. Bu ifade '+(item.a?'yanlış.':'doğru.'):'Yanlış cevap. Doğrusu '+'ABCD'[item.a]+'.'}</h2>
+      <div style="margin-top:18px">${reason(selected)}${right?'':reason(item.a)}</div>
+      ${other.length?(isTF()?reason(other[0]):`<details><summary>Diğer şıklar neden yanlış?</summary>${other.map(reason).join('')}</details>`):''}
+    </section>`;
+  }
+  function question(screen){
+    const item=itemFor(screen),count=st.list.length,id=key(screen);
+    const answer=st.answers[id],graded=validChoice(answer),choice=graded?answer:st.drafts[id];
+    const total=score(st), number=st.pos+1;
+    main.innerHTML=`<div class="row">
+      <div class="kicker">${isTF()?'İfade':'Soru'} ${number} / ${count} · ${escape(screen.title)}</div>
+      ${isBoard()?'':`<span class="sub">${total.correct} doğru · ${total.wrong} yanlış · ${total.blank} kalan</span>`}</div>
+      <div class="progress"><i style="width:${100*number/count}%"></i></div>
+      ${screen.reading?`<article class="reading-text" lang="en"><strong>${escape(LESSON.passageTitle)}</strong>${escape(LESSON.passage)}</article>`:''}
+      <section class="question q-item" data-i="0">
+      ${isTF()?'<p class="instruction">'+(screen.reading?'Metne göre bu ifade doğru mu, yanlış mı?':'İfade doğru mu, yanlış mı?')+'</p>':''}
+      <h1 lang="en">${escape(item.q).replace('   B:', '\nB:')}</h1>
+      <div class="answers" role="group" aria-label="Seçenekler">
+      ${item.o.map((option,i)=>{
+        const chosen=choice===i;
+        const state=graded?i===item.a?'right':chosen?'wrong':'':chosen?'pick':'';
+        const tagName=isBoard()?'div':'button';
+        const status=graded?(i===item.a?(chosen?'✓ Seçimin':'✓ Doğru'):chosen?'✕ Seçimin':''):'';
+        return `<${tagName} class="option ${state}" ${isBoard()?'':`data-choice="${i}" aria-pressed="${chosen}" aria-disabled="${graded}"`}>
+          ${isTF()?'':`<span class="badge">${'ABCD'[i]}</span>`}<span class="answer-label" lang="${isTF()?'tr':'en'}">${escape(option)}</span>
+          ${status?`<span class="tag">${status}</span>`:''}</${tagName}>`;
+      }).join('')}</div></section>
+      ${isBoard()?'':graded?explanation(item,answer):`<div class="actions"><button class="primary" id="check" ${validChoice(choice)?'':'disabled'}>Kontrol et</button></div>`}`;
+    if(!isBoard()) B.mcq(main,screen.sections[0],screen,0);
+  }
+  function writing(){
+    main.innerHTML=`<section class="write"><div class="row"><div class="kicker">Yazma · 20 puan · 40–60 kelime</div></div>
+      <h1 lang="en">All about me</h1>
+      <p>Kendini İngilizce kısa bir paragrafla tanıt. Cümlelerin kısa ve basit olabilir; her cümle büyük harfle başlasın, noktayla bitsin.</p>
+      <ol class="paper" style="padding-left:2.7em">
+        <li>Adını, yaşını, nerede yaşadığını ve ne iş yaptığını yaz.</li>
+        <li>Ailenden bir kişiyi anlat: kim, nasıl biri, ne iş yapıyor?</li>
+        <li>Hafta sonları genellikle ne yaptığını yaz (always, usually, sometimes).</li>
+        <li>Geçen hafta sonu ne yaptığını yaz (went, visited, watched …).</li>
+      </ol>
+      ${isBoard()?'':`<textarea id="email" maxlength="3000" lang="en" placeholder="My name is …" aria-label="İngilizce paragraf taslağı"></textarea>
+      <div class="row"><strong id="words"></strong><span class="sub">Taslak bu sayfada kalır. Yenilemeden önce kopyala veya kâğıda yaz.</span></div>`}</section>`;
+    if(!isBoard()){
+      const input=$('email');
+      input.value=st.writing;
+      input.oninput=()=>{
+        st.writing=input.value;
+        const n=(input.value.match(/\S+/g)||[]).length;
+        $('words').textContent=n+' kelime'+(n>=40&&n<=60?' ✓':'');
+      };
+      input.oninput();
+    }
+  }
+  function results(){
+    if(isBoard()){
+      main.innerHTML='<section class="write"><h1>Cevaplarını kontrol et.</h1><p>Adını ve soyadını yazdın mı? 40 sorunun hepsini cevapladın mı?</p><p>Paragrafında dört maddeye de değindin mi?</p></section>';
+      return;
+    }
+    const {correct,wrong,blank}=score(st);
+    const firstBlank=st.list.findIndex(s=>!validChoice(st.answers[s.id]));
+    const firstWrong=st.list.findIndex(s=>validChoice(st.answers[s.id])&&st.answers[s.id]!==itemFor(s).a);
+    main.innerHTML=`<section class="result"><h1>${isTF()?'Doğru / Yanlış':'Test'} · ${blank?'Ara sonuç':'Sonuçlar'}</h1>
+      <div class="score">${isTF()?correct+' / 10':correct*2+' / 80'}</div>
+      <p>${correct} doğru · ${wrong} yanlış · ${blank} kontrol edilmemiş soru</p>
+      <div class="numbers">${st.list.map((s,i)=>{
+        const a=st.answers[s.id],grade=!validChoice(a)?'':a===itemFor(s).a?'good':'bad';
+        const status=grade==='good'?'doğru':grade==='bad'?'yanlış':'kontrol edilmedi';
+        return `<button data-pos="${i}" aria-label="Soru ${i+1}, ${status}" class="${grade}">${i+1}${grade==='good'?' ✓':grade?' ×':''}</button>`;
+      }).join('')}</div>
+      <p>${isTF()?'Tekrar puanı sınav hazırlığından ayrıdır.':'Yazma bölümü 20 puan. Öğretmenin ayrıca değerlendirecek.'}<br>Soru numarasına dokunarak çözümüne dönebilirsin.</p>
+      <div class="inline">
+        ${blank?`<button class="primary" data-pos="${firstBlank}">Eksikleri tamamla</button>`:''}
+        ${wrong?`<button data-pos="${firstWrong}">İlk yanlışa git</button>`:''}
+        ${isTF()?'':'<button data-pos="40">Yazma</button>'}
+        <button id="switch">${isTF()?'40 soruya geç':'Doğru / Yanlış çalış'}</button>
+        <button id="fresh">Baştan başla</button>
+      </div></section>`;
+    main.querySelectorAll('[data-pos]').forEach(b=>b.onclick=()=>show(+b.dataset.pos));
+    $('switch').onclick=()=>{mode=isTF()?'test':'binary';home()};
+    $('fresh').onclick=resetPrompt;
+  }
+  function fit(){
+    main.style.setProperty('--fit',1);
+    if(!isBoard()||innerWidth<=800||!st.list)return;
+    const available=innerHeight-document.querySelector('.mast').offsetHeight-$('controls').offsetHeight-6;
+    if(main.offsetHeight>available)main.style.setProperty('--fit',Math.max(.74,available/main.offsetHeight));
+  }
+  function veil(){
+    $('shade').querySelector('h2').textContent=timer.left?'Perde kapalı':'Süre doldu';
+    $('shade-info').textContent=!timer.left?'Kâğıdını teslim et.':timer.end?'Süre devam ediyor.':'Süre duraklatıldı.';
+    if(!$('shade').open)$('shade').showModal();
+  }
+  function tick(){
+    if(!isBoard()||!st.list)return;
+    if(timer.end){
+      timer.left=Math.max(0,Math.ceil((timer.end-Date.now())/1000));
+      if(!timer.left){timer.end=0;veil()}
+    }
+    $('time').textContent=[Math.floor(timer.left/60),timer.left%60].map(x=>String(x).padStart(2,'0')).join(':');
+    $('time').style.color=timer.left<=300?'#b21839':'';
+    $('pause').disabled=!timer.left;
+    $('pause').textContent=timer.end?'Duraklat':timer.left?'Sürdür':'Bitti';
+  }
+  function pauseBoard(){
+    tick();
+    timer.end=0;
+    tick();
+  }
+  async function full(){
+    try{
+      if(document.fullscreenElement)await document.exitFullscreen();
+      else await document.documentElement.requestFullscreen();
+    }catch{
+      $('full').title='Tarayıcının tam ekran özelliğini kullan';
+      $('full').textContent='F11';
+    }
+  }
+  function init(){
+    $('menu').onclick=home;
+    $('prev').onclick=()=>show(st.pos-1);
+    $('next').onclick=()=>show(st.pos+1);
+    jump.onchange=()=>{show(jump.selectedIndex);jump.blur()};
+    $('restart').onclose=()=>{
+      if($('restart').returnValue==='reset'){
+        sessions.delete(sessionKey());
+        home();
+      }
+    };
+    $('full').onclick=full;
+    document.addEventListener('fullscreenchange',()=>{
+      const label=document.fullscreenElement?'Tam ekrandan çık':'Tam ekran';
+      $('full').title=label+' (F)';
+      $('full').setAttribute('aria-label',label);
+    });
+    $('pause').onclick=()=>{
+      if(timer.end)pauseBoard();
+      else if(timer.left){timer.end=Date.now()+timer.left*1000;tick()}
+    };
+    $('curtain').onclick=veil;
+    $('uncover').onclick=()=>$('shade').close();
+    document.addEventListener('keydown',e=>{
+      if(e.altKey||e.metaKey||e.ctrlKey||e.repeat||['TEXTAREA','INPUT','SELECT'].includes(e.target.tagName)||$('restart').open)return;
+      const k=e.key.toLowerCase();
+      if(k==='f'){full();return}
+      if(!st.list)return;
+      if(k==='p'&&isBoard()){$('shade').open?$('shade').close():veil();return}
+      if($('shade').open)return;
+      if(k==='arrowleft')show(st.pos-1);
+      if(k==='arrowright')show(st.pos+1);
+    });
+    window.addEventListener('resize',fit);
+    setInterval(tick,400);
+    home();
+  }
+  init();
+})();
+
+</script>
+</body>
+</html>

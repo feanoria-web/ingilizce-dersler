@@ -266,6 +266,50 @@ window.LESSON_CATALOG = [
     "url": "lessons/a1/day-12.html"
   },
   {
+    "id": "a1/general-exam",
+    "level": "A1",
+    "title": "A1 sınav hazırlığı · Açıklamalı çözümler",
+    "description": "1–12. derslerden 40 soruluk sınav hazırlığı: her şıkkın Türkçe gerekçesini incele, kısa bir paragraf yaz. Ayrıca 10 Doğru/Yanlış sorusuyla tekrar yapabilir veya soruları tahtada açabilirsin.",
+    "number": null,
+    "order": 12.5,
+    "date": "2026-12-18",
+    "duration": "60 dk",
+    "tags": [
+      "Sınav hazırlığı",
+      "Genel tekrar",
+      "Doğru / Yanlış",
+      "Yazma"
+    ],
+    "url": "lessons/a1/general-exam.html"
+  },
+  {
+    "id": "a1/day-13",
+    "level": "A1",
+    "title": "Davetler, Atatürk’ün fikirleri ve seyahat",
+    "description": "A1 on üçüncü ders (19–20 Aralık, iki gün, her gün 09.00–13.00, sekiz bölüm): resimli betimlemeler, mesaj, e-posta ve sesli mesajla davet, öneriler (Let’s, How about), kibar teklif ve ret, telefonda davet, karışık diyaloğu sıralamak, davetiyedeki bilgiler, Atatürkçülüğün altı ilkesi ve Atatürk’ün fikirleri, davetiye yazmak, seyahat kelimeleri ve konuşması, gezi metninde doğru ve yanlış, telefon konuşması, sözlükle okuma, bağlı cümleler, özetteki yanlış cümleler, kartpostal ve e-posta.",
+    "number": 13,
+    "order": 13,
+    "date": "2026-12-19",
+    "duration": "420 dk",
+    "tags": [
+      "Resimler",
+      "Davet",
+      "Öneriler",
+      "Teklif ve ret",
+      "Telefon",
+      "Diyalog",
+      "Davetiye",
+      "Atatürkçülük",
+      "Seyahat",
+      "Doğru / yanlış",
+      "Sözlük",
+      "Bağlı cümleler",
+      "Kartpostal",
+      "E-posta"
+    ],
+    "url": "lessons/a1/day-13.html"
+  },
+  {
     "id": "a2/day-01",
     "level": "A2",
     "title": "Tanışma ve iletişim",

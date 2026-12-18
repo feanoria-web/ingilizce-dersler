@@ -17,8 +17,8 @@ export function instrumentAssessments(source, relativePath = 'index.html') {
     html = html.replace(before, after);
     coverage.hooks.push(name);
   };
-  if (file === 'lessons/a2/general-exam.html') {
-    coverage.family = 'a2-exam';
+  if (file === 'lessons/a2/general-exam.html' || file === 'lessons/a1/general-exam.html') {
+    coverage.family = file.startsWith('lessons/a1/') ? 'a1-exam' : 'a2-exam';
     hook('exam-choice', 'st.answers[id] = selected;', 'st.answers[id] = selected; window.EnglishAssessment?.choice(id,item,item.o,selected,item.a,st.attempt);');
     hook('exam-explanation', 'st.explained.add(id);', 'st.explained.add(id); window.EnglishAssessment?.help?.(id,"answer");');
   } else if (html.includes('function bindChoice(el, o, s, k, correct)')) {
