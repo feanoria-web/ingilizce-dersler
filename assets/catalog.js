@@ -310,6 +310,33 @@ window.LESSON_CATALOG = [
     "url": "lessons/a1/day-13.html"
   },
   {
+    "id": "a1/day-14",
+    "level": "A1",
+    "title": "Genel tekrar: A1 gramer ve ana konular",
+    "description": "A1 on dördüncü ders, genel tekrar (26 Aralık cumartesi, 09.00–13.00, dört bölüm): 1–13. derslerin bütün grameri ve ana konuları; am, is, are ve otel kayıt formu, have got ve sahiplik, this / these, a / an ve çoğullar, geniş zaman ve saat, sıklık, sevdiklerimiz, tarih ve hava, can, emir cümleleri ve yol tarifi, şimdiki zaman, geçmiş zaman ve seyahat tecrübeleri, Atatürk’ün hayatı ve fikirleri, There is / are, alışveriş ve miktarlar, karşılaştırma, sorular, davetler ve söyleşi. Özet ekranı tıklanabilir bir gramer haritası.",
+    "number": 14,
+    "order": 14,
+    "date": "2026-12-26",
+    "duration": "210 dk",
+    "tags": [
+      "Genel tekrar",
+      "Gramer haritası",
+      "be",
+      "have got",
+      "Geniş zaman",
+      "Şimdiki zaman",
+      "Geçmiş zaman",
+      "Atatürk",
+      "There is / are",
+      "some / any",
+      "Karşılaştırma",
+      "Sorular",
+      "Otel formu",
+      "Söyleşi"
+    ],
+    "url": "lessons/a1/day-14.html"
+  },
+  {
     "id": "a2/day-01",
     "level": "A2",
     "title": "Tanışma ve iletişim",
