@@ -1,0 +1,72 @@
+[
+  [
+    "used to",
+    "“I used to smoke” means that the speaker still smokes.",
+    1,
+    "“used to” geçmişte olan ama artık olmayan alışkanlığı anlatır; konuşan kişi şimdi sigara içmiyor. İfade yanlış.",
+    "Doğru seçim: used to geçmişte kalmış bir alışkanlıktır. “I used to smoke” = Eskiden sigara içerdim (artık içmiyorum)."
+  ],
+  [
+    "Present perfect",
+    "“She has gone to Izmir” means she is in Izmir now or on her way there.",
+    0,
+    "Doğru seçim: has gone to gidip henüz dönmemiş olmak demektir; kişi şu an İzmir'de ya da yolda.",
+    "“has been to” ile karıştırma: has been to gidip dönmektir, has gone to ise kişinin hâlâ orada olduğunu anlatır. İfade doğru."
+  ],
+  [
+    "Koşul cümleleri",
+    "“If I won the lottery, I would buy a boat” talks about a situation the speaker thinks is unlikely.",
+    0,
+    "Doğru seçim: ikinci tip koşul (If + past, would) gerçek dışı ya da olası görülmeyen durumları anlatır.",
+    "If + past simple, would yapısı olasılığı düşük, hayalî bir durumu anlatır; konuşan kişi piyango çıkacağını beklemiyor. İfade doğru."
+  ],
+  [
+    "unless",
+    "“Unless you hurry, you'll miss the bus” means “If you don't hurry, you'll miss the bus.”",
+    0,
+    "Doğru seçim: unless = if not. İki cümle aynı anlamı taşır: Acele etmezsen otobüsü kaçırırsın.",
+    "unless zaten olumsuz bir koşul bildirir ve “if not” ile aynı anlamdadır; bu yüzden iki cümle eşdeğerdir. İfade doğru."
+  ],
+  [
+    "İlgi cümlecikleri",
+    "In “The man who called you is my uncle”, we can replace who with which.",
+    1,
+    "which yalnızca eşya ve hayvanlar için kullanılır; adam bir insan olduğu için who ya da that kullanılmalı. İfade yanlış.",
+    "Doğru seçim: insanlar için who / that, eşyalar için which. “The man which called you” yanlış olur."
+  ],
+  [
+    "Past perfect",
+    "In “When I got home, my wife had cooked dinner”, the dinner was cooked after I arrived.",
+    1,
+    "had cooked (past perfect), yemeğin ben eve gelmeden önce pişirildiğini gösterir. İfade yanlış.",
+    "Doğru seçim: past perfect daha önce olan olayı anlatır. Yemek ben eve varmadan önce hazırdı."
+  ],
+  [
+    "Edilgen yapı",
+    "“The bridge was built in 1988” tells us who built the bridge.",
+    1,
+    "Edilgen cümle işi yapanı söylemez; yalnızca köprünün ne zaman yapıldığını söyler. Yapanı söylemek için by gerekir. İfade yanlış.",
+    "Doğru seçim: edilgen yapıda yapan kişi genelde söylenmez; “by the city council” gibi bir ek olmadan yapanı bilemeyiz."
+  ],
+  [
+    "Dolaylı sorular",
+    "“Do you know where the station is?” is a correct and polite question.",
+    0,
+    "Doğru seçim: dolaylı soruda özne + fiil sırası kullanılır: where the station is. Hem doğru hem kibar.",
+    "Cümle doğrudur: Do you know … ile başlayan dolaylı soruda soru sırası (where is the station) kullanılmaz. İfade doğru."
+  ],
+  [
+    "Okuma",
+    "In Manchester, Daniel used to drive everywhere.",
+    0,
+    "Doğru seçim: metinde “I used to drive everywhere in Manchester” yazıyor.",
+    "Metne tekrar bak: Daniel Manchester'da her yere arabayla giderdi; Bursa'da ise metro ve servis kullanıyor. İfade doğru."
+  ],
+  [
+    "Okuma",
+    "Daniel's internet was installed on time.",
+    1,
+    "Metinde “It was installed two weeks late” yazıyor; internet zamanında değil, iki hafta geç bağlandı. İfade yanlış.",
+    "Doğru seçim: internet iki hafta geç bağlandı ve Daniel şirketi üç kez aradı."
+  ]
+]

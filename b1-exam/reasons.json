@@ -1,0 +1,362 @@
+[
+  {
+    "answer": 3,
+    "reasons": [
+      "“I'm doing my homework at the moment.” şu anda ne yaptığını söyler; “What are you doing?” sorusunun cevabıdır, meslek sorusunun değil.",
+      "“I'm fine, thank you.” hal hatır sorusuna (How are you?) verilen cevaptır. “What do you do?” ise iş sorar.",
+      "“I'd like a cup of tea.” bir şey isterken kullanılır; “What would you like?” sorusuna cevaptır.",
+      "“What do you do?” kalıbı karşındakinin mesleğini sorar (Ne iş yapıyorsun?). Cevap meslek ve iş yeriyle verilir: I'm a nurse."
+    ]
+  },
+  {
+    "answer": 0,
+    "reasons": [
+      "Geçmişte olup artık olmayan alışkanlık için used to + yalın fiil: I used to climb trees (Eskiden ağaca tırmanırdım).",
+      "“use to” olumlu cümlede yanlıştır; -d düşmez. “use to” yalnızca did ile kurulan soru ve olumsuzda kullanılır: Did you use to …?",
+      "“am used to” şimdiye ait bir alışkanlığı anlatır (bir şeye alışkın olmak) ve ardından isim ya da -ing gelir; yalın fiil gelmez.",
+      "“was used to” geçmişte bir şeye alışkın olmak demektir ve ardından -ing ya da isim gelir: I was used to climbing … Burada yalın fiil var."
+    ]
+  },
+  {
+    "answer": 0,
+    "reasons": [
+      "be used to + isim / -ing = bir şeye alışkın olmak. On yıldır Bursa'da yaşadığı için trafiğe alışkın: I am used to the traffic.",
+      "“used to the traffic” anlamsızdır; used to ardından fiil ister ve geçmişte kalmış bir alışkanlığı anlatır, alışkınlığı değil.",
+      "“use to” tek başına olumlu cümlede kullanılmaz; ayrıca bir isimle (the traffic) birlikte gelmez.",
+      "“am used” yarım kalmış bir yapıdır; “alışkın olmak” anlamı için to gerekir: am used to the traffic."
+    ]
+  },
+  {
+    "answer": 2,
+    "reasons": [
+      "“went” geçmiş zamandır ve belli bir zaman ister (I went to London last year). “Three times” hayat tecrübesi olduğu için present perfect gerekir.",
+      "“was going” geçmişte devam eden bir eylemi anlatır; kaç kez yapıldığını söylemek için kullanılmaz.",
+      "Hayat tecrübesi ve kaç kez yapıldığı present perfect ile söylenir: I have been to London three times. been to = gidip dönmek.",
+      "“have gone to” gidip hâlâ orada olmak demektir. Konuşan kişi buradaysa “have gone to London three times” mantıksızdır."
+    ]
+  },
+  {
+    "answer": 1,
+    "reasons": [
+      "“cleans” geniş zamandır, genel bir alışkanlığı anlatır. “all morning” ve yorgunluk, süren bir eylemi gösterir.",
+      "Az önce bitmiş ya da hâlâ süren ve etkisi görülen uzun bir eylem için present perfect continuous: has been cleaning (yorgun görünüyor).",
+      "“since” bir başlangıç noktası ister (since 8 o'clock); “has cleaned since all morning” dilbilgisi açısından yanlıştır.",
+      "“is cleaned” edilgendir: temizlenmek. Kadın temizlenmiyor, temizlik yapıyor; etken yapı gerekir."
+    ]
+  },
+  {
+    "answer": 3,
+    "reasons": [
+      "“for” bir süre ile kullanılır (for ten years); 2015 bir süre değil, bir başlangıç noktasıdır.",
+      "“ago” past simple ile kullanılır ve süreden sonra gelir (ten years ago); present perfect ile kullanılmaz.",
+      "“from” genelde to ile birlikte bir aralık verir (from 2015 to 2020); present perfect ile “beri” anlamında since gerekir.",
+      "Bir başlangıç noktası (yıl, tarih, olay) ile since kullanılır: since 2015 (2015'ten beri)."
+    ]
+  },
+  {
+    "answer": 0,
+    "reasons": [
+      "Birinci tip koşul: If + present simple, … will. Gelecekten söz etse de if'li bölümde will kullanılmaz: If it rains tomorrow …",
+      "If'li bölümde will kullanılmaz; ✗ If it will rain. Gelecek anlamı ana cümledeki will ile verilir.",
+      "“rained” geçmiş zamandır; ikinci tip koşulda (If it rained, we would …) kullanılır, ana cümlede will varken uymaz.",
+      "“would rain” if'li bölümde kullanılmaz; would ana cümlenin fiilidir."
+    ]
+  },
+  {
+    "answer": 1,
+    "reasons": [
+      "“have” birinci tip koşulda kullanılır ve ana cümlede will ister; burada would var.",
+      "İkinci tip koşul (şimdiki ya da gelecekteki hayalî durum): If + past simple, … would + fiil. If I had more free time …",
+      "If'li bölümde will kullanılmaz; ayrıca would ile birlikte birinci ve ikinci tip karışmış olur.",
+      "“would have” if'li bölümde kullanılmaz; would yalnızca ana cümlede yer alır."
+    ]
+  },
+  {
+    "answer": 1,
+    "reasons": [
+      "“will be rain” yanlıştır; will ardından yalın fiil gelir (will rain). Ayrıca kanıta dayalı tahminde going to daha doğaldır.",
+      "Şu anki bir kanıta (kara bulutlar) dayanan tahmin be going to ile söylenir: It is going to rain.",
+      "“rains” geniş zamandır, genel bir gerçeği anlatır (It rains a lot in winter); şimdi görülen bir işarete dayalı tahmin için kullanılmaz.",
+      "“is raining to” diye bir yapı yoktur; going to kalıbındaki going atlanamaz."
+    ]
+  },
+  {
+    "answer": 2,
+    "reasons": [
+      "“electrician” (elektrikçi) kablo, priz ve sigortalarla ilgilenir; damlayan musluk onun işi değildir.",
+      "“mechanic” (tamirci) araba ve motor tamir eder; ev tesisatına bakmaz.",
+      "Su, musluk ve borularla ilgili arızalara plumber (tesisatçı) bakar: The tap is dripping → call a plumber.",
+      "“decorator” boya ve duvar kâğıdı işi yapar; musluk tamir etmez."
+    ]
+  },
+  {
+    "answer": 2,
+    "reasons": [
+      "“make a message” İngilizcede kullanılmaz; mesaj alınır (take) ya da bırakılır (leave).",
+      "“leave you a message” mesaj bırakmak demektir; bunu arayan kişi söyler, telefonu açan değil.",
+      "Telefonu açan kişi “Not alayım mı?” derken take a message kullanır. Arayan kişi ise leave a message der.",
+      "“say a message” doğal bir ifade değildir; “Can I take a message?” kalıplaşmış sorudur."
+    ]
+  },
+  {
+    "answer": 3,
+    "reasons": [
+      "“which” eşya ve hayvanlar için kullanılır; kadından söz ederken who gerekir.",
+      "“whose” sahiplik bildirir ve ardından isim gelir (the woman whose son …); burada doğrudan fiil var.",
+      "“where” yer bildirir (the house where I live); kişi için kullanılmaz.",
+      "İnsanlardan söz eden ilgi cümleciğinde who (ya da that) kullanılır: The woman who lives next door …"
+    ]
+  },
+  {
+    "answer": 1,
+    "reasons": [
+      "“which” kullanılsaydı edat gerekirdi (the café which we met in); edatsız hâli yanlıştır.",
+      "Bir yerde olan bir olayı anlatırken where kullanılır: the café where we first met (ilk tanıştığımız kafe).",
+      "“who” yalnızca insanlar için kullanılır; kafe bir yerdir.",
+      "“when” zaman bildirir (the day when we met); burada bir yer var."
+    ]
+  },
+  {
+    "answer": 3,
+    "reasons": [
+      "“cooked” bitmiş bir eylemi anlatır; elektriğin kesildiği anda yemeğin hâlâ pişirildiğini göstermez.",
+      "“am cooking” şimdiki zamandır; cümlenin geri kalanı (went out) geçmişte.",
+      "“had cooked” yemeğin elektrik kesilmeden önce bittiğini anlatır; “suddenly” ise bir eylemin yarıda kesildiğini gösteriyor.",
+      "Geçmişte devam eden bir eylem (was cooking) başka bir kısa olayla (went out) kesilir: past continuous + when + past simple."
+    ]
+  },
+  {
+    "answer": 0,
+    "reasons": [
+      "Kibarca pazarlık için Could you do it for …? ya da Is there any discount? kullanılır.",
+      "“Give me it for 3,500.” emir cümlesidir ve kabadır; ayrıca doğal sıralama “Give it to me” olurdu.",
+      "B fiyatı yüksek bulduğunu söyledi; “It's very cheap” onun söylediğiyle çelişir.",
+      "“I'll take two” satın alma kararıdır; fiyatın fazla olduğunu söyleyen biri pazarlık yapar, iki tane almaz."
+    ]
+  },
+  {
+    "answer": 2,
+    "reasons": [
+      "“complaint” isimdir (şikâyet); to'dan sonra fiil gerekir. İsimle söylemek isteseydik: I'd like to make a complaint.",
+      "“to complaining” yanlıştır; would like to ardından -ing almaz.",
+      "I'd like to ardından yalın fiil gelir: I'd like to complain about … (… hakkında şikâyette bulunmak istiyorum).",
+      "“make complain” yanlıştır; doğrusu make a complaint (isimle) ya da yalnızca complain."
+    ]
+  },
+  {
+    "answer": 0,
+    "reasons": [
+      "“I couldn't agree more.” (Daha fazla katılamazdım = Kesinlikle katılıyorum.) B'nin sonraki cümlesiyle de uyumlu.",
+      "“I'm agree” yanlıştır; agree bir fiildir ve be almaz: I agree with you.",
+      "B her zaman internetten kıyafet aldığını söylüyor; “I don't agree at all” bu cümleyle çelişir.",
+      "“That's not true.” itiraz bildirir; B'nin internetten alışveriş sevdiğini söyleyen cümlesiyle uyuşmaz."
+    ]
+  },
+  {
+    "answer": 1,
+    "reasons": [
+      "“born” tek başına fiil değildir; mutlaka be ile kullanılır: was born.",
+      "Doğmak İngilizcede edilgen yapıdır: be born. Geçmişte olduğu için was born: He was born in 1881.",
+      "“has been born” yanlıştır; doğum tarihi belli bir geçmiş olaydır ve past simple ister.",
+      "“is born” şimdiki zaman olur; 1881 geçmişte kaldığı için was born gerekir."
+    ]
+  },
+  {
+    "answer": 3,
+    "reasons": [
+      "“proclaimed” etken yapıdır; cumhuriyet bir şeyi ilan etmedi, ilan edildi. Edilgen yapı gerekir.",
+      "“has proclaimed” hem etken hem de present perfect; belli bir tarih (29 October 1923) past simple ister.",
+      "“is proclaiming” şimdiki zaman ve etkendir; tarihî bir olay için uygun değildir.",
+      "Cumhuriyet ilan edildi: eylemi yapan değil, eylemden etkilenen özne. Geçmiş edilgen: was + V3 → was proclaimed."
+    ]
+  },
+  {
+    "answer": 2,
+    "reasons": [
+      "“already leaves” geniş zamandır; geçmişte anlatılan bir olayla (arrived) uyuşmaz.",
+      "“has already left” present perfect'tir, şimdiye bağlanır; cümle geçmişte (arrived) geçtiği için past perfect gerekir.",
+      "Geçmişteki iki olaydan önce olanı past perfect ile anlatılır: tren biz varmadan önce gitmişti → had already left.",
+      "“was already leave” dilbilgisi açısından yanlıştır; was ile yalın fiil birlikte kullanılmaz."
+    ]
+  },
+  {
+    "answer": 2,
+    "reasons": [
+      "“does the museum open” doğrudan soru sırasıdır; Could you tell me ile başlayan cümlede do / does düşer.",
+      "“opens the museum” sırası yanlıştır; özne (the museum) fiilden önce gelmeli.",
+      "Dolaylı soruda (Could you tell me …?) soru sırası kullanılmaz; özne + fiil sırası gelir: what time the museum opens.",
+      "Dolaylı soruda does kullanılmaz; “the museum does open” vurgulu ve yanlış bir yapı olur."
+    ]
+  },
+  {
+    "answer": 1,
+    "reasons": [
+      "“is starting to” bu cümlede anlamsızdır; ardından fiil gelmesi gerekir ve tarife bilgisi için uygun değildir.",
+      "Tarife, ders programı gibi sabit planlar için gelecekte bile present simple kullanılır: The course starts at 9 a.m.",
+      "“will starting” yanlıştır; will ardından yalın fiil gelir (will start).",
+      "“start” tekil özneyle (my course) -s almalı: starts."
+    ]
+  },
+  {
+    "answer": 0,
+    "reasons": [
+      "good at gibi edatlardan sonra fiil -ing alır: I'm good at working under pressure (baskı altında çalışmakta iyiyim).",
+      "“good at work” işte iyi olmak anlamına gelir; burada çalışmak fiili kastediliyor ve edattan sonra -ing gerekir.",
+      "“good at to work” yanlıştır; at bir edattır ve to + fiil almaz.",
+      "“worked” geçmiş zaman biçimidir; edattan sonra kullanılmaz."
+    ]
+  },
+  {
+    "answer": 3,
+    "reasons": [
+      "“will” geri kaydırılmamış hâlidir; “the next day” ile birlikte dolaylı anlatımda would kullanılmalıdır.",
+      "“can” cümlenin anlamını değiştirir (yapabilmek); asıl cümlede will vardı.",
+      "“is going call” yanlıştır; going to'da to eksik ve zaman da geri kaydırılmamış.",
+      "Dolaylı anlatımda zaman bir geri kayar: will → would. tomorrow da the next day olur: She said she would call me the next day."
+    ]
+  },
+  {
+    "answer": 0,
+    "reasons": [
+      "200'den 900'e büyük ve hızlı bir artış var: rose sharply (keskin bir şekilde arttı). Fiili niteleyen zarf -ly alır.",
+      "“slightly” hafifçe demektir; 200'den 900'e çıkmak hafif bir artış değildir.",
+      "“sharp” sıfattır; fiili (rose) nitelemek için zarf gerekir: sharply. Sıfat isimle kullanılır: a sharp rise.",
+      "“slowly” yavaşça demektir; bir ayda 200'den 900'e çıkmak yavaş değil, çok hızlı bir artıştır."
+    ]
+  },
+  {
+    "answer": 1,
+    "reasons": [
+      "“must” şimdiki ya da gelecekteki zorunluluk içindir; “It was a rule” geçmişi gösteriyor.",
+      "Geçmişteki zorunluluk had to ile söylenir; must'ın geçmiş biçimi yoktur: we had to take our shoes off.",
+      "“mustn't” yasak bildirir; ayakkabı çıkarmak yasak değil, kuraldı.",
+      "“didn't have to” zorunlu değildi demektir; “It was a rule” ile çelişir."
+    ]
+  },
+  {
+    "answer": 2,
+    "reasons": [
+      "“mind to turn” yanlıştır; mind fiili to + fiil almaz.",
+      "“mind turn” yanlıştır; mind'dan sonra fiil -ing almalıdır.",
+      "Would you mind ardından -ing gelir: Would you mind turning the music down? (Müziği biraz kısar mısınız?)",
+      "“turned” geçmiş zaman biçimidir; Would you mind ile kullanılmaz."
+    ]
+  },
+  {
+    "answer": 1,
+    "reasons": [
+      "“unless” = if not; “ev iyi durumda bırakılmazsa iade edilir” anlamı çıkar, bu mantıksızdır.",
+      "provided that = … şartıyla, … olması koşuluyla. Ev iyi durumda bırakılırsa depozito iade edilir.",
+      "“even if” = … olsa bile; ev iyi durumda bırakılsa bile demek koşul ilişkisini bozar.",
+      "“although” = -e rağmen; iki fikir arasında zıtlık yoktur, koşul vardır."
+    ]
+  },
+  {
+    "answer": 3,
+    "reasons": [
+      "“if” ile cümle “Fişin varsa iade alamazsın” olur; mantığa ters düşer.",
+      "“provided that” … şartıyla demektir; olumsuz ana cümleyle birlikte yine “fişin varsa alamazsın” anlamı çıkar.",
+      "“as long as” da … olduğu sürece demektir ve aynı mantık hatasını yapar.",
+      "unless = if not: Fişin yoksa iade alamazsın. You can't get a refund unless you have the receipt."
+    ]
+  },
+  {
+    "answer": 1,
+    "reasons": [
+      "“has delayed” etken yapıdır ve bir nesne ister (has delayed the passengers); tren gecikmeye uğradı, edilgen gerekir.",
+      "Anonslarda edilgen present perfect kullanılır: The train has been delayed (Tren rötar yaptı / geciktirildi).",
+      "“is delaying” trenin bir şeyi geciktirdiği anlamına gelir; anons dilinde kullanılmaz.",
+      "“delayed itself” doğal değildir; tren kendini geciktirmez."
+    ]
+  },
+  {
+    "answer": 0,
+    "reasons": [
+      "Keep going until you reach … = … varana kadar devam et. until bir sınır noktasını gösterir.",
+      "“by” bir zaman sınırı bildirir (by Friday); yol tarifinde “varana kadar” anlamı vermez.",
+      "“since” geçmişte bir başlangıç noktası bildirir; ileriye dönük bir hareket için kullanılmaz.",
+      "“while” iki eylemin aynı anda olduğunu gösterir; “varana kadar” anlamı vermez."
+    ]
+  },
+  {
+    "answer": 0,
+    "reasons": [
+      "put off = ertelemek. until next Thursday ile birlikte “toplantıyı perşembeye erteleyebilir miyiz?” anlamı çıkar.",
+      "“bring forward” öne almaktır; “until next Thursday” ertelemeyi gösterdiği için uymaz.",
+      "“call off” iptal etmektir; iptal edilen bir toplantı perşembeye kadar sürmez, until ile uyuşmaz.",
+      "“fit in” birini araya sıkıştırmak demektir (Could you fit me in?); toplantıyı ertelemek anlamı vermez."
+    ]
+  },
+  {
+    "answer": 3,
+    "reasons": [
+      "“That finally made us decide” yarım bir yapı oluşturur; was ile bağlanan bir özne olarak kullanılamaz.",
+      "“Which” burada soru ya da ilgi zamiri olur; “the thing that” anlamını veren What gerekir.",
+      "“It finally made us decide was …” iki fiili (made, was) bağlayamaz; vurgu yapısı What ile kurulur.",
+      "Vurgu yapı: What + cümle + was … = Sonunda karar vermemizi sağlayan şey uzun yoldu. What = the thing that."
+    ]
+  },
+  {
+    "answer": 2,
+    "reasons": [
+      "Daniel üniversitenin yakınında oturuyor ama orada okumuyor; mühendis olarak çalışıyor.",
+      "Margaret teyzesi mektubu alan kişi; Bursa'da yaşadığına dair bir bilgi yok, Daniel onu davet ediyor.",
+      "Metinde açıkça yazıyor: I moved to Bursa in October because I got a job as an engineer at a car factory.",
+      "Türkçe öğreniyor ama bu taşınma nedeni değil; taşındıktan sonra akşam kursuna başladı."
+    ]
+  },
+  {
+    "answer": 3,
+    "reasons": [
+      "18,000 lira aylık kiradır; depozito iki aylık kira olarak ödendi.",
+      "9,000 lira metinde geçmiyor; kiranın yarısıdır, depozito değildir.",
+      "Metinde “I had to pay two months' rent as a deposit” yazıyor; depozito ödendi.",
+      "Aylık kira 18,000 lira ve iki aylık kira depozito olarak ödendi: 2 × 18,000 = 36,000 lira."
+    ]
+  },
+  {
+    "answer": 0,
+    "reasons": [
+      "Metne göre ev sahibi zemin katta oturuyor ve çok nazik; ilk akşam bir tabak sarma getirdi.",
+      "Metin tam tersini söylüyor: The landlord … is very kind.",
+      "Ev sahibi aynı binada, zemin katta (on the ground floor) oturuyor.",
+      "Metinde ev sahibinin Daniel'ın iş arkadaşı olduğuna dair bir bilgi yok."
+    ]
+  },
+  {
+    "answer": 2,
+    "reasons": [
+      "Manchester'da her yere arabayla giderdi (used to drive) ama Bursa'da metro ve servis kullanıyor.",
+      "Yürüyerek gittiğine dair bir bilgi yok; yol elli dakika ve metro ile servis kullanıyor.",
+      "Metinde “here I take the metro and then a factory bus” yazıyor; yolculuk yaklaşık elli dakika sürüyor.",
+      "Metinde taksi geçmiyor; işe metro ve fabrika servisiyle gidiyor."
+    ]
+  },
+  {
+    "answer": 2,
+    "reasons": [
+      "Metroya binmeye devam ediyor; alışmak, bırakmak anlamına gelmez.",
+      "Manchester'da metroya değil, arabaya binerdi; ayrıca get used to geçmişteki alışkanlık anlamına gelmez.",
+      "get used to = alışmak. Daniel uzun yolculuğa yavaş yavaş alışıyor; artık ona normal gelmeye başlıyor.",
+      "Alışmak, giderek daha çok nefret etmek değildir; yolda kitap okuduğunu da söylüyor."
+    ]
+  },
+  {
+    "answer": 1,
+    "reasons": [
+      "Ekim, Bursa'ya taşındığı aydır; kurslara Kasım'da başladı.",
+      "Metinde “I've been going to evening classes since November, twice a week” yazıyor.",
+      "“almost a year” yurt dışında iş aradığı süredir, kursa gittiği süre değil.",
+      "“two weeks” internetin ne kadar geç bağlandığını anlatır; kursla ilgili değildir."
+    ]
+  },
+  {
+    "answer": 3,
+    "reasons": [
+      "Taşınmaktan söz etmiyor; yalnızca resmî bir şikâyet yazacağını söylüyor.",
+      "Şirketi zaten üç kez aradı (I've called the company three times); ilk kez aramayacak.",
+      "Kira ile internet şirketinin bir ilgisi yok; metinde böyle bir şey yazmıyor.",
+      "Birinci tip koşul cümlesi: If it isn't fixed by Friday, I'll write a formal complaint."
+    ]
+  }
+]

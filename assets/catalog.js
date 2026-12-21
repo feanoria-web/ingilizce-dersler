@@ -597,6 +597,34 @@ window.LESSON_CATALOG = [
     "url": "lessons/a2/general-exam.html"
   },
   {
+    "id": "a2/day-12",
+    "level": "A2",
+    "title": "Okul, meslekler ve hayalimdeki iş",
+    "description": "A2 on ikinci ders, 21–22 Aralık (iki gün, 4 × 100 dk): sınıf içi yönergeler ve Let's (okuyalım, dinleyelim, tekrarlayalım), öğretmenin etkinlik açıklamalarını anlamak, bilinmeyen kelimenin anlamını, okunuşunu ve yazılışını sormak, kulübe ve kütüphaneye kayıtta bilgi vermek, must, mustn't ve don't have to ile okul kuralları, bir öğrencinin günü, eğitim geçmişi, önceki ve şimdiki iş, yurt mu aile mi, ev mi kütüphane mi tartışması, resimdeki meslekler, işleri yorucu, sıkıcı, eğlenceli gibi sıfatlarla anlatmak, geniş zamanla meslek sahiplerinin ne yaptığı, kendi işim, konuşmanın kişisel mi iş mi olduğunu anlamak, iş yerinde güvenlik uyarıları, make ve do (hata yapmak, başvuru yapmak, acele etmek, dikkat etmek), hayalimdeki meslek.",
+    "number": 12,
+    "order": 12,
+    "date": "2026-12-21",
+    "duration": "400 dk",
+    "tags": [
+      "Sınıf yönergeleri",
+      "Let's",
+      "Kelime sormak",
+      "Kayıt formu",
+      "must / mustn't",
+      "Okul hayatı",
+      "Eğitim geçmişi",
+      "Görüş bildirmek",
+      "Meslekler",
+      "Sıfatlar",
+      "Geniş zaman",
+      "Benim işim",
+      "Güvenlik uyarıları",
+      "make / do",
+      "Hayalimdeki meslek"
+    ],
+    "url": "lessons/a2/day-12.html"
+  },
+  {
     "id": "a2/practice",
     "level": "A2",
     "title": "Tanışma ve konuşma · Ek çalışma",
@@ -922,6 +950,59 @@ window.LESSON_CATALOG = [
       "put off / bring forward"
     ],
     "url": "lessons/b1/day-14.html"
+  },
+  {
+    "id": "b1/general-exam",
+    "level": "B1",
+    "title": "B1 sınav hazırlığı · Açıklamalı çözümler",
+    "description": "1–14. derslerden 40 soruluk sınav hazırlığı: zamanlar, used to, koşul cümleleri, ilgi cümlecikleri, edilgen yapı, dolaylı soru ve anlatım, pazarlık, şikâyet, Atatürk, iş dünyası, ev ve ulaşım. Her şıkkın Türkçe gerekçesini incele, resmî bir e-posta yaz. Ayrıca 10 Doğru/Yanlış sorusuyla tekrar yapabilir veya soruları tahtada açabilirsin.",
+    "number": null,
+    "order": 14.5,
+    "date": "2026-12-21",
+    "duration": "75 dk",
+    "tags": [
+      "Sınav hazırlığı",
+      "Genel tekrar",
+      "Doğru / Yanlış",
+      "Okuma",
+      "Resmî e-posta",
+      "Yazma"
+    ],
+    "url": "lessons/b1/general-exam.html"
+  },
+  {
+    "id": "b1/day-15",
+    "level": "B1",
+    "title": "Sağlık, hizmetler ve resmî iletişim",
+    "description": "B1 on beşinci ders, 21–23 Aralık (üç gün, 6 × 100 dk): telefonla, internetten ve uygulamadan sağlık randevusu almak, iptal etmek, ertelemek; should have ve resmî e-postayla özür ve mazeret; present perfect ve for / since ile sağlık sorununu anlatmak; muayene talimatları; had better ve advised me (not) to ile doktorun tavsiyeleri; ilaç etiketleri, son kullanma tarihi ve prospektüs; dolaylı sorularla eczacıya doz ve yan etki sormak; market, restoran, emlak ofisi ve seyahat acentesinde kibar istekler; kamu kurumuna resmî bilgi talebi ve telefon; despite ve although ile şikâyet; gelen cevaplara karşılık; in order to, so as not to ve so that ile amaç bildirmek; hizmet, bilgi ve şikâyet formları; Once you have ve unless ile başvuru talimatları.",
+    "number": 15,
+    "order": 15,
+    "date": "2026-12-21",
+    "duration": "600 dk",
+    "tags": [
+      "Doktor randevusu",
+      "Özür ve mazeret",
+      "should have",
+      "Resmî e-posta",
+      "Sağlık sorunu",
+      "for / since",
+      "Muayene",
+      "had better",
+      "İlaç etiketi",
+      "Prospektüs",
+      "Eczane",
+      "Dolaylı sorular",
+      "Hizmet yerleri",
+      "Resmî bilgi talebi",
+      "Telefon",
+      "Şikâyet",
+      "despite / although",
+      "Amaç bildirmek",
+      "so that",
+      "Form doldurmak",
+      "Başvuru talimatları"
+    ],
+    "url": "lessons/b1/day-15.html"
   },
   {
     "id": "b1/practice",
