@@ -624,6 +624,23 @@
     "url": "lessons/a2/day-12.html"
   },
   {
+    "id": "a2/classroom-mock-exam",
+    "level": "A2",
+    "title": "A2 deneme sınavı · Sınıf yönergeleri",
+    "description": "Ders 12’nin sınıf yönergeleri ve emir kipi (Open your books, Don’t talk, Let’s …, Work in pairs) üzerine basit bir deneme sınavı: 8 bölüm, 100 puan, 40 dakika. Sınav kâğıdını PDF ya da Word olarak indir, yazdır ve çöz; sonra cevap anahtarıyla kontrol et.",
+    "number": null,
+    "order": 12.5,
+    "date": "2026-12-22",
+    "duration": "40 dk",
+    "tags": [
+      "Deneme sınavı",
+      "Sınıf yönergeleri",
+      "Emir kipi",
+      "PDF / Word"
+    ],
+    "url": "lessons/a2/classroom-mock-exam.html"
+  },
+  {
     "id": "a2/practice",
     "level": "A2",
     "title": "Tanışma ve konuşma · Ek çalışma",

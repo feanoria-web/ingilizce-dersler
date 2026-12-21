@@ -1,6 +1,7 @@
 import path from 'node:path';
 import vm from 'node:vm';
 import {instrumentYdsBreakReview} from './break-review-yds.mjs';
+import {DOWNLOADS_PAGE} from './instrument-assessments.mjs';
 
 export const clean = value => typeof value === 'string' ? value.replace(/<[^>]*>/g, '').replace(/\{\w\|([^}]+)\}/g, '$1').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim() : '';
 const brief = value => { const text=clean(value); return text.length>260 ? text.slice(0,257).replace(/\s+\S*$/, '')+'…' : text; };
@@ -78,6 +79,8 @@ export function instrumentBreakReview(source,relativePath,{versions={}}={}) {
   const normalized=relativePath.replace(/\\/g,'/');
   if(path.posix.isAbsolute(normalized)||normalized.split('/').includes('..'))throw new Error('Break review path must stay within the site.');
   if(!/^lessons\/(?:a1|a2|b1|yds)\/.+\.html?$/i.test(normalized)||source.includes('id="english-break-review-script"'))return source;
+  // A downloads page has no lesson screens and no breaks to review.
+  if(DOWNLOADS_PAGE.test(source))return source;
   if(normalized==='lessons/b1/practice.html') {
     // This older workbook had no actual break pages. Add them between its three teaching blocks.
     const anchor='function initializeBoard(){';

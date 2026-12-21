@@ -11,6 +11,11 @@ test('all published lesson families load versioned static learning metadata with
   for(const level of ['a1','a2','b1','yds'])for(const file of await fs.readdir(new URL(`../lessons/${level}/`,import.meta.url))){
     if(!file.endsWith('.html'))continue;
     const path=`lessons/${level}/${file}`,source=await fs.readFile(new URL('../'+path,import.meta.url),'utf8');
+    if(/<meta name="page-model" content="downloads">/.test(source)){
+      // Downloads pages have no screens: break review and learning hooks leave them unchanged.
+      assert.equal(instrumentLearning(instrumentBreakReview(source,path),path),source);
+      checked.add(path);continue;
+    }
     const withBreaks=instrumentBreakReview(instrumentAssessments(source,path).html,path);
     const published=instrumentLearning(withBreaks,path,{versions:{'learning-page-bridge.js':'new123','assessment-bridge.js':'new456'}});
     assert.match(published,/learning-page-bridge\.js\?v=new123/);assert.match(published,/assessment-bridge\.js\?v=new456/);

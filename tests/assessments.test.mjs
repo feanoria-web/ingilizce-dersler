@@ -27,6 +27,12 @@ test('every discovered lesson has grading coverage and every published inline sc
   for (const file of paths) {
     const original = await readFile(new URL('lessons/' + file, base), 'utf8');
     const { html, coverage } = instrumentAssessments(original, 'lessons/' + file);
+    if (coverage.family === 'downloads') {
+      // Printable-material pages have nothing to grade online and stay unchanged.
+      assert.equal(coverage.hooks.length, 0, file);
+      assert.equal(html, original, file);
+      continue;
+    }
     assert.ok(coverage.hooks.length >= 2, file);
     assert.equal((html.match(/id="english-assessment-bridge"/g) || []).length, 1);
     assert.ok(html.indexOf('id="english-assessment-bridge"') < html.indexOf('<script', html.indexOf('id="english-assessment-bridge"')));

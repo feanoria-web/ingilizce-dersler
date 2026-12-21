@@ -1,5 +1,9 @@
 import path from 'node:path';
 
+// Printable-material pages (PDF / Word downloads) declare this marker. They have no
+// on-screen activities, so assessment, break-review and learning hooks leave them alone.
+export const DOWNLOADS_PAGE = /<meta\s+name="page-model"\s+content="downloads"\s*\/?>/i;
+
 // Exact, fail-closed build transforms. Offline source lessons are never changed.
 export function instrumentAssessments(source, relativePath = 'index.html') {
   if (typeof source !== 'string') throw new TypeError('HTML must be a string.');
@@ -51,6 +55,9 @@ export function instrumentAssessments(source, relativePath = 'index.html') {
     hook('yds-practice-checked', 'answer.checked=true;answer.attempts=(answer.attempts||0)+1;', 'answer.checked=true;answer.attempts=(answer.attempts||0)+1;if(window.EnglishAssessment?.choice(id,q,q.options,answer.choice,q.answer))window.EnglishAssessment?.help?.(id,"answer");');
     hook('yds-practice-retry', 'if(QUESTION_MAP.has(id)){state.answers[id]={attempts:', 'if(QUESTION_MAP.has(id)){window.EnglishAssessment?.reset(id);state.answers[id]={attempts:');
     hook('yds-submitted-exam', 'const q=QUESTION_MAP.get(id),choice=exam.choices[id];', 'const q=QUESTION_MAP.get(id),choice=exam.choices[id];window.EnglishAssessment?.choice(id,q,q.options,choice,q.answer,"exam:"+exam.started);');
+  } else if (DOWNLOADS_PAGE.test(html)) {
+    coverage.family = 'downloads';
+    coverage.ungraded = ['Printable downloads are completed on paper; nothing on this page is graded online.'];
   }
   if (coverage.hooks.length) {
     if (!/<head\b[^>]*>/i.test(html)) throw new Error(`${file}: no head for assessment bridge.`);

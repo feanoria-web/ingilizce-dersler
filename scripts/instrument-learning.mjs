@@ -1,9 +1,12 @@
 import path from 'node:path';
+import {DOWNLOADS_PAGE} from './instrument-assessments.mjs';
 
 export function instrumentLearning(source,relativePath,{versions={}}={}) {
   const file=relativePath.replace(/\\/g,'/');
   if(path.posix.isAbsolute(file)||file.split('/').includes('..'))throw new Error('Learning path must stay within site.');
   if(!/^lessons\/(a1|a2|b1|yds)\/.+\.html?$/.test(file)||source.includes('id="english-learning-page-bridge"'))return source;
+  // Downloads pages have no screens to track; the access script still records the visit.
+  if(DOWNLOADS_PAGE.test(source))return source;
   let html=source;
   const replace=(anchor,body)=>{
     const count=typeof anchor==='string'?html.split(anchor).length-1:[...html.matchAll(anchor)].length;
