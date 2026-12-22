@@ -312,16 +312,15 @@ window.LESSON_CATALOG = [
   {
     "id": "a1/mock-exam",
     "level": "A1",
-    "title": "A1 genel gramer testi · 25 soru",
-    "description": "A1 derslerimizin genel gramer tekrarı: am / is / are, a / an, have got, geniş zaman, şimdiki zaman, geçmiş zaman, there is / are, some / any, can, karşılaştırma. 1 sayfalık gramer özeti ve 25 kolay test sorusu (100 puan, 30 dakika). PDF ya da Word olarak indir, yazdır ve çöz; sonra cevap anahtarıyla kontrol et.",
+    "title": "A1 deneme sınavı · Kolay genel tekrar",
+    "description": "A1 derslerimizden kolay bir deneme sınavı: tanışma, aile, meslekler, renkler, saatler, günlük işler, ev, hava ve alışveriş. 8 bölüm, 100 puan, 40 dakika. Sınav kâğıdını PDF ya da Word olarak indir, yazdır ve çöz; sonra cevap anahtarıyla kontrol et.",
     "number": null,
     "order": 13.5,
     "date": "2026-12-22",
-    "duration": "30 dk",
+    "duration": "40 dk",
     "tags": [
-      "Gramer testi",
+      "Deneme sınavı",
       "Genel tekrar",
-      "25 soru",
       "Kolay",
       "PDF / Word"
     ],
