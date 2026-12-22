@@ -309,6 +309,23 @@
     "url": "lessons/a1/day-13.html"
   },
   {
+    "id": "a1/mock-exam",
+    "level": "A1",
+    "title": "A1 deneme sınavı · Kolay genel tekrar",
+    "description": "A1 derslerimizden kolay bir deneme sınavı: tanışma, aile, meslekler, renkler, saatler, günlük işler, ev, hava ve alışveriş. 8 bölüm, 100 puan, 40 dakika. Sınav kâğıdını PDF ya da Word olarak indir, yazdır ve çöz; sonra cevap anahtarıyla kontrol et.",
+    "number": null,
+    "order": 13.5,
+    "date": "2026-12-22",
+    "duration": "40 dk",
+    "tags": [
+      "Deneme sınavı",
+      "Genel tekrar",
+      "Kolay",
+      "PDF / Word"
+    ],
+    "url": "lessons/a1/mock-exam.html"
+  },
+  {
     "id": "a1/day-14",
     "level": "A1",
     "title": "Genel tekrar: A1 gramer ve ana konular",
