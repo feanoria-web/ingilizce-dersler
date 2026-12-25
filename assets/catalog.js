@@ -337,6 +337,25 @@ window.LESSON_CATALOG = [
     "url": "lessons/a1/day-14.html"
   },
   {
+    "id": "a1/25-questions",
+    "level": "A1",
+    "title": "25 soru, 25 konu anlatımı",
+    "description": "25 soruda A1 tekrarı. Her sorunun hemen altında o sorunun konu anlatımı var: kurallar, tablo, örnek cümleler, sık yapılan hatalar ve aynı konudan yeni sorular. 15 gramer, 5 kelime ve konuşma, 5 okuma sorusu; sonunda puan ve tekrar listesi.",
+    "number": null,
+    "order": 14.5,
+    "date": "2026-12-26",
+    "duration": "100 dk",
+    "tags": [
+      "25 soru",
+      "Konu anlatımı",
+      "Gramer",
+      "Kelimeler",
+      "Okuma",
+      "Genel tekrar"
+    ],
+    "url": "lessons/a1/25-questions.html"
+  },
+  {
     "id": "a2/day-01",
     "level": "A2",
     "title": "Tanışma ve iletişim",
