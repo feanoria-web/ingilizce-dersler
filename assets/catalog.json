@@ -660,6 +660,31 @@
     "url": "lessons/a2/classroom-mock-exam.html"
   },
   {
+    "id": "a2/day-13",
+    "level": "A2",
+    "title": "The Job Hunt: oyunlu iş arama macerası",
+    "description": "A2 on üçüncü ders, 28–29 Aralık (iki gün, 4 × 100 dk): baştan sona oyunlu bir iş arama macerası. On bir istasyon: meslek tahmini (could be, because), meslek röportajı, maaş ve izin, radyo programı, iş görüşmesi, ekli e-posta, başvuru formu, ricalar, telefonda mesaj, resmî mektup ve geçmiş zaman. Her istasyonda konu anlatımı var; çark, hız turu, hafıza oyunu, iş müzayedesi ve sonunda kaçış odası.",
+    "number": 13,
+    "order": 13,
+    "date": "2026-12-28",
+    "duration": "400 dk",
+    "tags": [
+      "Oyunlu ders",
+      "Kaçış odası",
+      "İş görüşmesi",
+      "could be",
+      "Çalışma koşulları",
+      "Radyo programı",
+      "Ekli e-posta",
+      "Başvuru formu",
+      "Ricalar",
+      "Telefonda mesaj",
+      "Resmî mektup",
+      "Geçmiş zaman"
+    ],
+    "url": "lessons/a2/day-13.html"
+  },
+  {
     "id": "a2/practice",
     "level": "A2",
     "title": "Tanışma ve konuşma · Ek çalışma",
