@@ -685,6 +685,32 @@
     "url": "lessons/a2/day-13.html"
   },
   {
+    "id": "a2/day-14",
+    "level": "A2",
+    "title": "The Time Machine: geçmişi anlatmak",
+    "description": "A2 on dördüncü ders, 29 Aralık – 5 Ocak (üç gün, 5 × 100 dk): “Geçmiş” ünitesine bir zaman makinesiyle giriyoruz. Telefonla QR okutup girilen canlı hikâye oyunu Keep Talking, hikâye anlatmak, last / ago / in 2003, geçmişte sorular, yolculuk fiilleri, hafta sonu yazısı, altı resimli kayıp bavul hikâyesi, when ve while, because ve so, eskiden ve şimdi, Have you ever, son haberler ve Atatürkçülük. Her istasyonda konu anlatımı, sonunda yedi kilitli kaçış oyunu var.",
+    "number": 14,
+    "order": 14,
+    "date": "2026-12-29",
+    "duration": "500 dk",
+    "tags": [
+      "Canlı oyun",
+      "Oyunlu ders",
+      "Geçmiş zaman",
+      "ago · last · in",
+      "Wh- soruları",
+      "Yolculuk fiilleri",
+      "Resimli hikâye",
+      "when / while",
+      "because / so",
+      "used to",
+      "Have you ever",
+      "just · already · yet",
+      "Atatürkçülük"
+    ],
+    "url": "lessons/a2/day-14.html"
+  },
+  {
     "id": "a2/practice",
     "level": "A2",
     "title": "Tanışma ve konuşma · Ek çalışma",
@@ -1063,6 +1089,32 @@
       "Başvuru talimatları"
     ],
     "url": "lessons/b1/day-15.html"
+  },
+  {
+    "id": "b1/day-16",
+    "level": "B1",
+    "title": "On Air: radyo, televizyon ve gazete",
+    "description": "B1 on altıncı ders, 29–30 Aralık (iki gün, 4 × 100 dk): bir radyonun haber masasında on bir istasyon. Trafik ve kaza anonsları, uyarılar ve hava tahmini, kısa röportajlar, radyo mülakatı, yarışma şartları, spor yaralanması yönergeleri, televizyon programları, gazete manşetleri, tavsiye ve kibarca tartışmak. Ortasında telefonla QR okutup girilen canlı hikâye oyunu Keep Talking, sonunda kilitli stüdyo. Her istasyonda konu anlatımı var.",
+    "number": 16,
+    "order": 16,
+    "date": "2026-12-29",
+    "duration": "400 dk",
+    "tags": [
+      "Canlı oyun",
+      "Oyunlu ders",
+      "Trafik anonsu",
+      "Hava durumu",
+      "Röportaj",
+      "Third conditional",
+      "Future perfect",
+      "Yarışma şartları",
+      "have something done",
+      "so … that",
+      "Manşet dili",
+      "Tavsiye",
+      "Question tags"
+    ],
+    "url": "lessons/b1/day-16.html"
   },
   {
     "id": "b1/practice",
