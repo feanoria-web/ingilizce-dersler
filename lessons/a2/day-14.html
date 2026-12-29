@@ -1827,8 +1827,11 @@ function save() {st.teacher=false; clearTimeout(saveT); saveT = setTimeout(() =>
 
   /* door to the live classroom game (board page + phones); says whether the game server answers */
   R.live = (o) => `${secTitle(o)}<div class="lve"><div class="lve-a"><span class="lve-fm">98.7 <small>FM</small></span><h3>${o.name}</h3><p>${o.text}</p><div class="row"><a class="btn primary lve-b" href="${o.url}/board" target="_blank" rel="noopener">📺 Oyunu tahtada aç</a><span class="lve-s" data-s role="status">Sunucuya bakılıyor …</span></div></div><form class="lve-j" data-j><h3>📱 Telefondan katılın</h3><p>Tahtadaki QR kodu okutun: iPhone ve Android’de kamera yeter, uygulama yok. Kamera açılmazsa tahtadaki dört harfi buraya yazın.</p><div class="row"><input data-c maxlength="4" autocapitalize="characters" autocomplete="off" spellcheck="false" aria-label="Oda kodu" placeholder="ABCD"><button class="btn">Katıl →</button></div></form><div class="lve-n" data-no hidden><b>Oyuna şu anda ulaşılamıyor.</b> ${o.off}</div></div>`;
-  B.live = (el, o) => { const s = $("[data-s]", el), ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 8000);
-    fetch(o.url + "/api/health", { signal: ctl.signal, cache: "no-store" }).then(r => r.ok ? r.json() : Promise.reject(new Error("health"))).then(() => { s.textContent = "● Oyun hazır"; s.classList.add("ok"); }).catch(() => { s.textContent = "● Ulaşılamıyor"; s.classList.add("no"); $("[data-no]", el).hidden = false; }).finally(() => clearTimeout(t));
+  B.live = (el, o) => { const s = $("[data-s]", el), no = $("[data-no]", el); let again = 0;
+    /* a short drop of the connection must not leave the door shut: keep asking until the server answers */
+    const look = () => { const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 8000);
+      fetch(o.url + "/api/health", { signal: ctl.signal, cache: "no-store" }).then(r => r.ok ? r.json() : Promise.reject(new Error("health"))).then(() => { s.textContent = "● Oyun hazır"; s.classList.remove("no"); s.classList.add("ok"); no.hidden = true; }).catch(() => { s.textContent = "● Ulaşılamıyor, yeniden deneniyor …"; s.classList.remove("ok"); s.classList.add("no"); no.hidden = false; again = setTimeout(() => { if (el.isConnected) look(); }, 5000); }).finally(() => clearTimeout(t)); };
+    look();
     $("[data-j]", el).addEventListener("submit", e => { e.preventDefault(); const c = $("[data-c]", el).value.toUpperCase().replace(/[^A-Z0-9]/g, ""); if (c.length !== 4) return toast("Tahtadaki dört harfi yazın."); const w = window.open(o.url + "/" + c, "_blank"); if (w) w.opener = null; else location.assign(o.url + "/" + c); }); };
 
   /* gap fill */
